@@ -1,0 +1,472 @@
+#define _POSIX_C_SOURCE 200809L
+
+#include "tls_adapter.h"
+#include "client_hello_parser.h"
+
+#include <limits.h>
+#include <string.h>
+#include <stdio.h>
+#include <strings.h>
+#include <stdlib.h>
+
+#include <openssl/crypto.h>
+#include <openssl/err.h>
+
+/* TLS extension type values from the TLS specification. */
+#define PQC_EXT_SUPPORTED_GROUPS 10U
+#define PQC_EXT_KEY_SHARE        51U
+
+static int pqc_ssl_ex_index = -1;
+
+static const char *pqc_openssl_group_name(int config)
+{
+    switch (config) {
+    case PQC_C1: return "X25519";
+    case PQC_C2: return "X25519MLKEM768";
+    case PQC_C3: return "MLKEM768";
+    default: return NULL;
+    }
+}
+
+static void pqc_connection_state_free(
+    void *parent,
+    void *ptr,
+    CRYPTO_EX_DATA *ad,
+    int idx,
+    long argl,
+    void *argp)
+{
+    (void)parent;
+    (void)ad;
+    (void)idx;
+    (void)argl;
+    (void)argp;
+
+    free(ptr);
+}
+
+int pqc_tls_adapter_init(void)
+{
+    if (pqc_ssl_ex_index >= 0)
+        return 1;
+
+    pqc_ssl_ex_index = SSL_get_ex_new_index(
+        0, NULL, NULL, NULL, pqc_connection_state_free
+    );
+
+    return pqc_ssl_ex_index >= 0;
+}
+
+const struct pqc_tls_connection_state *
+pqc_tls_adapter_get_state(const SSL *ssl)
+{
+    if (ssl == NULL || pqc_ssl_ex_index < 0)
+        return NULL;
+
+    return (const struct pqc_tls_connection_state *)
+        SSL_get_ex_data(ssl, pqc_ssl_ex_index);
+}
+
+static int pqc_fail(
+    struct pqc_tls_connection_state *state,
+    int *alert,
+    int alert_value)
+{
+    state->failed = 1;
+    state->failure_alert = alert_value;
+
+    fprintf(stderr,
+            "ADAPTER_FAILURE callback_count=%d alert=%d "
+            "selected_config=%d supported=0x%02x valid=0x%02x\n",
+            state->callback_count, alert_value,
+            state->selected_config,
+            state->supported_first, state->valid_first);
+    fflush(stderr);
+
+    if (alert != NULL)
+        *alert = alert_value;
+
+    return SSL_CLIENT_HELLO_ERROR;
+}
+
+static int pqc_parse_client_hello(
+    SSL *ssl,
+    struct pqc_group_list *supported,
+    struct pqc_key_share_list *shares,
+    enum pqc_parse_status *parse_status)
+{
+    const unsigned char *supported_data = NULL;
+    const unsigned char *share_data = NULL;
+    size_t supported_len = 0;
+    size_t share_len = 0;
+
+    int has_supported;
+    int has_shares;
+
+    has_supported = SSL_client_hello_get0_ext(
+        ssl,
+        PQC_EXT_SUPPORTED_GROUPS,
+        &supported_data,
+        &supported_len
+    );
+
+    has_shares = SSL_client_hello_get0_ext(
+        ssl,
+        PQC_EXT_KEY_SHARE,
+        &share_data,
+        &share_len
+    );
+
+    *parse_status = pqc_parse_supported_groups(
+        has_supported,
+        supported_data,
+        supported_len,
+        supported
+    );
+
+    if (*parse_status != PQC_PARSE_OK)
+        return 0;
+
+    *parse_status = pqc_parse_client_key_share(
+        has_shares,
+        share_data,
+        share_len,
+        shares
+    );
+
+    return *parse_status == PQC_PARSE_OK;
+}
+
+static int pqc_client_hello_callback(
+    SSL *ssl,
+    int *alert,
+    void *arg)
+{
+    const struct pqc_tls_adapter_config *config =
+        (const struct pqc_tls_adapter_config *)arg;
+
+    struct pqc_tls_connection_state *state;
+    struct pqc_group_list supported_groups = { NULL, 0 };
+    struct pqc_key_share_list key_shares = { NULL, 0 };
+
+    enum pqc_parse_status parse_status;
+
+    pqc_mask_t supported_mask = 0;
+    pqc_mask_t immediate_mask = 0;
+    pqc_mask_t valid_mask = 0;
+
+    enum pqc_status selector_status;
+    unsigned int ranked_count = 0;
+    unsigned int rank_index;
+    int ranked[3] = { -1, -1, -1 };
+
+    const char *selected_name;
+
+    if (ssl == NULL || config == NULL ||
+        pqc_ssl_ex_index < 0) {
+        if (alert != NULL)
+            *alert = SSL_AD_INTERNAL_ERROR;
+        return SSL_CLIENT_HELLO_ERROR;
+    }
+
+    state = (struct pqc_tls_connection_state *)
+        SSL_get_ex_data(ssl, pqc_ssl_ex_index);
+
+    if (state == NULL) {
+        state = calloc(1, sizeof(*state));
+
+        if (state == NULL) {
+            if (alert != NULL)
+                *alert = SSL_AD_INTERNAL_ERROR;
+            return SSL_CLIENT_HELLO_ERROR;
+        }
+
+        state->selected_config = -1;
+        state->alternative_from[0] = -1;
+        state->alternative_from[1] = -1;
+        state->alternative_to[0] = -1;
+        state->alternative_to[1] = -1;
+
+        if (SSL_set_ex_data(
+                ssl, pqc_ssl_ex_index, state) != 1) {
+            free(state);
+            if (alert != NULL)
+                *alert = SSL_AD_INTERNAL_ERROR;
+            return SSL_CLIENT_HELLO_ERROR;
+        }
+    }
+
+    if (state->failed)
+        return pqc_fail(state, alert, SSL_AD_INTERNAL_ERROR);
+
+    state->callback_count++;
+
+    fprintf(stderr, "ADAPTER_CALLBACK_ENTER count=%d\n",
+            state->callback_count);
+    fflush(stderr);
+
+    /* Only the initial ClientHello and one HRR retry are expected. */
+    if (state->callback_count > 2)
+        return pqc_fail(state, alert, SSL_AD_HANDSHAKE_FAILURE);
+
+    if (!pqc_parse_client_hello(
+            ssl,
+            &supported_groups,
+            &key_shares,
+            &parse_status)) {
+
+        fprintf(stderr, "ADAPTER_PARSE_FAILED status=%s\n",
+                pqc_parse_status_name(parse_status));
+        fflush(stderr);
+
+        int alert_value =
+            (parse_status == PQC_PARSE_MISSING_REQUIRED)
+            ? SSL_AD_MISSING_EXTENSION
+            : (parse_status == PQC_PARSE_NO_MEMORY)
+                ? SSL_AD_INTERNAL_ERROR
+                : SSL_AD_DECODE_ERROR;
+
+        pqc_group_list_free(&supported_groups);
+        pqc_key_share_list_free(&key_shares);
+
+        return pqc_fail(state, alert, alert_value);
+    }
+
+    pqc_derive_config_masks(
+        &supported_groups,
+        &key_shares,
+        &supported_mask,
+        &immediate_mask
+    );
+
+    pqc_group_list_free(&supported_groups);
+    pqc_key_share_list_free(&key_shares);
+
+    /*
+     * HRR path:
+     * Do not run the selector again.
+     * The original selected configuration must remain supported.
+     */
+    if (state->callback_count == 2) {
+        state->second_client_hello_seen = 1;
+        state->supported_second = supported_mask;
+
+        if (state->selected_config < 0 ||
+            state->selected_config > PQC_C3 ||
+            (supported_mask &
+             (pqc_mask_t)(1u << state->selected_config)) == 0) {
+            return pqc_fail(
+                state, alert, SSL_AD_HANDSHAKE_FAILURE
+            );
+        }
+
+        return SSL_CLIENT_HELLO_SUCCESS;
+    }
+
+    /* First ClientHello: compute the hard authorization intersection. */
+    state->supported_first = supported_mask;
+    state->immediate_first = immediate_mask;
+
+    selector_status = pqc_compute_valid(
+        supported_mask,
+        config->policy,
+        config->migration,
+        &valid_mask
+    );
+
+    state->valid_first = valid_mask;
+
+    fprintf(stderr,
+            "ADAPTER_MASKS supported=0x%02x immediate=0x%02x "
+            "selector_status=%s valid=0x%02x\n",
+            supported_mask, immediate_mask,
+            pqc_status_name(selector_status), valid_mask);
+    fflush(stderr);
+
+    if (selector_status != PQC_STATUS_OK) {
+        return pqc_fail(
+            state, alert, SSL_AD_HANDSHAKE_FAILURE
+        );
+    }
+
+    /*
+     * The selector requires immediate to be a subset of valid.
+     * A supported but unauthorized key share must not influence ranking.
+     */
+    immediate_mask = (pqc_mask_t)(immediate_mask & valid_mask);
+    state->immediate_first = immediate_mask;
+
+    selector_status = pqc_rank_candidates(
+        valid_mask,
+        immediate_mask,
+        config->mode,
+        config->loss_probability,
+        config->n_segments,
+        ranked,
+        &ranked_count
+    );
+
+    fprintf(stderr,
+            "ADAPTER_RANKING status=%s count=%u list=",
+            pqc_status_name(selector_status), ranked_count);
+    for (rank_index = 0; rank_index < ranked_count; ++rank_index)
+        fprintf(stderr, "%s%s", rank_index == 0 ? "" : ",",
+                pqc_config_name((enum pqc_config)ranked[rank_index]));
+    fputc('\n', stderr);
+    fflush(stderr);
+
+    if (selector_status != PQC_STATUS_OK || ranked_count == 0 ||
+        ranked_count > 3) {
+        return pqc_fail(
+            state, alert, SSL_AD_HANDSHAKE_FAILURE
+        );
+    }
+
+    memcpy(state->ranked_candidates, ranked,
+           ranked_count * sizeof(ranked[0]));
+    state->ranked_count = ranked_count;
+
+    for (rank_index = 0; rank_index < ranked_count; ++rank_index) {
+        int candidate = ranked[rank_index];
+
+#ifdef PQC_ENABLE_TEST_FAULT_INJECTION
+        pqc_mask_t candidate_bit = (pqc_mask_t)(1u << candidate);
+        if ((config->test_unavailable_mask & candidate_bit) != 0) {
+            fprintf(stderr,
+                    "F4_TEST_CANDIDATE_UNAVAILABLE rank=%u candidate=%s\n",
+                    rank_index,
+                    pqc_config_name((enum pqc_config)candidate));
+            fflush(stderr);
+
+            if (rank_index + 1 < ranked_count &&
+                state->alternative_count < 2) {
+                unsigned int event = state->alternative_count++;
+                state->alternative_occurred = 1;
+                state->alternative_from[event] = candidate;
+                state->alternative_to[event] = ranked[rank_index + 1];
+                state->alternative_cause[event] =
+                    PQC_ALTERNATIVE_CAUSE_TEST_INJECTED_UNAVAILABLE;
+                fprintf(stderr,
+                        "F4_ALTERNATIVE from=%s to=%s cause=TEST_INJECTED_UNAVAILABLE\n",
+                        pqc_config_name((enum pqc_config)candidate),
+                        pqc_config_name((enum pqc_config)ranked[rank_index + 1]));
+                fflush(stderr);
+            }
+            continue;
+        }
+#endif
+
+        state->selected_config = candidate;
+        selected_name = pqc_openssl_group_name(candidate);
+
+        if (selected_name == NULL) {
+            fprintf(stderr, "ADAPTER_SELECTED_NAME_NULL\n");
+            return pqc_fail(
+                state, alert, SSL_AD_INTERNAL_ERROR
+            );
+        }
+
+        {
+            int set_result = SSL_set1_groups_list(ssl, selected_name);
+
+            fprintf(stderr,
+                    "ADAPTER_SET_GROUP selected_name=%s result=%d\n",
+                    selected_name, set_result);
+            fflush(stderr);
+
+            /* A real OpenSSL API failure remains F2; never fall through. */
+            if (set_result != 1) {
+                ERR_print_errors_fp(stderr);
+                return pqc_fail(
+                    state, alert, SSL_AD_INTERNAL_ERROR
+                );
+            }
+        }
+
+        fprintf(stderr,
+                "ADAPTER_SELECTION_FINAL selected=%s rank=%u\n",
+                pqc_config_name((enum pqc_config)candidate), rank_index);
+        fflush(stderr);
+        return SSL_CLIENT_HELLO_SUCCESS;
+    }
+
+#ifdef PQC_ENABLE_TEST_FAULT_INJECTION
+    if (config->test_unavailable_mask != 0) {
+        state->alternative_exhausted = 1;
+        state->selected_config = -1;
+        fprintf(stderr,
+                "F4_ALTERNATIVES_EXHAUSTED ranked_count=%u\n",
+                ranked_count);
+        fflush(stderr);
+    }
+#endif
+
+    return pqc_fail(state, alert, SSL_AD_HANDSHAKE_FAILURE);
+}
+
+int pqc_tls_adapter_install(
+    SSL_CTX *ctx,
+    const struct pqc_tls_adapter_config *config)
+{
+    if (ctx == NULL || config == NULL ||
+        pqc_ssl_ex_index < 0)
+        return 0;
+
+    SSL_CTX_set_client_hello_cb(
+        ctx, pqc_client_hello_callback, (void *)config
+    );
+
+    return 1;
+}
+
+int pqc_tls_adapter_verify_negotiated(
+    SSL *ssl,
+    long *negotiated_nid)
+{
+    const struct pqc_tls_connection_state *state;
+    const char *expected_name;
+    const char *reported_name;
+    const char *converted_name;
+    long nid;
+
+    if (ssl == NULL)
+        return 0;
+
+    state = pqc_tls_adapter_get_state(ssl);
+
+    if (state == NULL || state->failed ||
+        state->callback_count < 1 ||
+        state->selected_config < PQC_C1 ||
+        state->selected_config > PQC_C3)
+        return 0;
+
+    expected_name =
+        pqc_openssl_group_name(state->selected_config);
+
+    if (expected_name == NULL)
+        return 0;
+
+    /*
+     * These getters are used only after a successful handshake.
+     * SSL_get_negotiated_group returns an OpenSSL NID.
+     */
+    reported_name = SSL_get0_group_name(ssl);
+    nid = SSL_get_negotiated_group(ssl);
+
+    if (nid <= 0 || nid > INT_MAX)
+        return 0;
+
+    converted_name = SSL_group_to_name(ssl, (int)nid);
+
+    if (reported_name == NULL || converted_name == NULL)
+        return 0;
+
+    if (strcasecmp(reported_name, expected_name) != 0 ||
+        strcasecmp(converted_name, expected_name) != 0)
+        return 0;
+
+    if (negotiated_nid != NULL)
+        *negotiated_nid = nid;
+
+    return 1;
+}

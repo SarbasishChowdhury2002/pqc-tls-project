@@ -1,0 +1,12 @@
+PCAP_LINKTYPE=1
+PCAP_PACKETS=72
+T9_PCAP_FLOWS=6
+T9_PCAP_FLOW=1 client_port=39894 messages=SH:0x001d final_group=0x001d final_name=X25519 expected_group=0x001d final_match=1 hrr_match=1
+T9_PCAP_FLOW=2 client_port=39906 messages=SH:0x11ec final_group=0x11ec final_name=X25519MLKEM768 expected_group=0x11ec final_match=1 hrr_match=1
+T9_PCAP_FLOW=3 client_port=39914 messages=SH:0x0201 final_group=0x0201 final_name=MLKEM768 expected_group=0x0201 final_match=1 hrr_match=1
+T9_PCAP_FLOW=4 client_port=39928 messages=HRR:0x001d,SH:0x001d final_group=0x001d final_name=X25519 expected_group=0x001d final_match=1 hrr_match=1
+T9_PCAP_FLOW=5 client_port=39944 messages=HRR:0x11ec,SH:0x11ec final_group=0x11ec final_name=X25519MLKEM768 expected_group=0x11ec final_match=1 hrr_match=1
+T9_PCAP_FLOW=6 client_port=39946 messages=HRR:0x0201,SH:0x0201 final_group=0x0201 final_name=MLKEM768 expected_group=0x0201 final_match=1 hrr_match=1
+T9_PCAP_FINAL_GROUP_MATCHES=6
+T9_PCAP_HRR_PATTERN_MATCHES=6
+T9_PCAP_RESULT=PASS

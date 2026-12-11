@@ -1,0 +1,3 @@
+CN=Delta CRL as Complete Test Leaf
+error 3 at 0 depth lookup: unable to get certificate CRL
+error ../../test/certs/delta-crl-as-complete-leaf.pem: verification failed

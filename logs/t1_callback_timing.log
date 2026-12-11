@@ -1,0 +1,17 @@
+T1_PROBE_START
+OpenSSL_runtime=OpenSSL 3.5.9 29 Sep 2026
+EVENT client_hello_callback time_ns=2062562099685 count=1
+EVENT server_handshake_message time_ns=2062562355744 handshake_type=2 length=122
+EVENT server_handshake_message time_ns=2062562419574 handshake_type=8 length=6
+EVENT server_handshake_message time_ns=2062562479855 handshake_type=11 length=458
+EVENT server_handshake_message time_ns=2062562575848 handshake_type=15 length=78
+EVENT server_handshake_message time_ns=2062562584566 handshake_type=20 length=36
+CLIENT_HANDSHAKE_SUCCESS
+SERVER_HANDSHAKE_SUCCESS
+callback_count=1
+server_handshake_message_count=5
+callback_entry_ns=2062562099685
+first_server_handshake_ns=2062562355744
+first_server_handshake_type=2
+T1_RESULT=PASS
+T1_SCOPE=normal_TLS1.3_handshake_no_forced_HRR

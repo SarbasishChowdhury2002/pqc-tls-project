@@ -1,0 +1,47 @@
+T9_TCP_PROBE_START
+OPENSSL=OpenSSL 3.5.9 29 Sep 2026
+TRANSPORT=TCP_LOOPBACK
+CASES=3_NORMAL_PLUS_3_FORCED_HRR
+T9_CASE_START case=1 target=C1 expected_group=X25519 forced_hrr=0 client_groups=X25519:X25519MLKEM768:MLKEM768 context_group=X25519MLKEM768
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x01 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+T9_CASE_RESULT case=1 status=PASS server_handshake=1 client_handshake=1 selected=0 callbacks=1 second_client_hello=0 server_group=x25519 server_nid=1034 server_converted=x25519 client_group=x25519 client_nid=1034 client_converted=x25519 client_verify=0
+T9_CASE_START case=2 target=C2 expected_group=X25519MLKEM768 forced_hrr=0 client_groups=X25519MLKEM768:MLKEM768:X25519 context_group=MLKEM768
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+T9_CASE_RESULT case=2 status=PASS server_handshake=1 client_handshake=1 selected=1 callbacks=1 second_client_hello=0 server_group=X25519MLKEM768 server_nid=16781804 server_converted=X25519MLKEM768 client_group=X25519MLKEM768 client_nid=16781804 client_converted=X25519MLKEM768 client_verify=0
+T9_CASE_START case=3 target=C3 expected_group=MLKEM768 forced_hrr=0 client_groups=MLKEM768:X25519:X25519MLKEM768 context_group=X25519
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x04 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+T9_CASE_RESULT case=3 status=PASS server_handshake=1 client_handshake=1 selected=2 callbacks=1 second_client_hello=0 server_group=MLKEM768 server_nid=16777729 server_converted=MLKEM768 client_group=MLKEM768 client_nid=16777729 client_converted=MLKEM768 client_verify=0
+T9_CASE_START case=4 target=C1 expected_group=X25519 forced_hrr=1 client_groups=X25519MLKEM768:X25519:MLKEM768 context_group=X25519MLKEM768
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=2
+T9_CASE_RESULT case=4 status=PASS server_handshake=1 client_handshake=1 selected=0 callbacks=2 second_client_hello=1 server_group=x25519 server_nid=1034 server_converted=x25519 client_group=x25519 client_nid=1034 client_converted=x25519 client_verify=0
+T9_CASE_START case=5 target=C2 expected_group=X25519MLKEM768 forced_hrr=1 client_groups=MLKEM768:X25519MLKEM768:X25519 context_group=MLKEM768
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x04 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+T9_CASE_RESULT case=5 status=PASS server_handshake=1 client_handshake=1 selected=1 callbacks=2 second_client_hello=1 server_group=X25519MLKEM768 server_nid=16781804 server_converted=X25519MLKEM768 client_group=X25519MLKEM768 client_nid=16781804 client_converted=X25519MLKEM768 client_verify=0
+T9_CASE_START case=6 target=C3 expected_group=MLKEM768 forced_hrr=1 client_groups=X25519:MLKEM768:X25519MLKEM768 context_group=X25519
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x01 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+T9_CASE_RESULT case=6 status=PASS server_handshake=1 client_handshake=1 selected=2 callbacks=2 second_client_hello=1 server_group=MLKEM768 server_nid=16777729 server_converted=MLKEM768 client_group=MLKEM768 client_nid=16777729 client_converted=MLKEM768 client_verify=0
+T9_TOTAL=6
+T9_PASSED=6
+T9_FAILED=0
+T9_TCP_PROBE_RESULT=PASS

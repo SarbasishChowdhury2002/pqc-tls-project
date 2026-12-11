@@ -1,0 +1,2 @@
+783596424a613a4b715f1a0ba4a938af4658f08a7a398a90e73e0c62d4a2f95e  logs/t5_c1_server_pass.log
+510d8f16de8bd069f62cbbe153f7c591eb39be14810abd252582c1977d4fe22e  logs/t5_c1_client_pass.log

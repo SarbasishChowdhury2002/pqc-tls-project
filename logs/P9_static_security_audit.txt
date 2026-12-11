@@ -1,0 +1,27 @@
+P9 STATIC SECURITY AUDIT
+Date: 2026-12-08
+Result: PASS — WITHIN AUDITED SOURCE SCOPE
+
+1. Forbidden APIs:
+   SSL_set1_groups() and SSL_CTX_set1_groups()
+   Result: No matches in src/, tests/, or probes/.
+
+2. Dangerous group-list tokens:
+   Searched source string literals for ?, DEFAULT, /, and *.
+   Result: No matches in src/.
+
+3. Group configuration calls:
+   Exactly one match in production source:
+   src/tls_adapter.c:331
+   SSL_set1_groups_list(ssl, selected_name)
+
+4. Interpretation:
+   The adapter applies the explicitly selected named group
+   to the current SSL connection. No prohibited group-setting
+   API was found in the searched source.
+
+5. Scope:
+   This is a source-level grep audit, not a binary or
+   dependency-level formal verification.
+
+P9_STATUS=PASS

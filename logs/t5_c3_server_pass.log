@@ -1,0 +1,18 @@
+Using default temp DH parameters
+ACCEPT
+SSL_accept:before SSL initialization
+SSL_accept:before SSL initialization
+SSL_accept:SSLv3/TLS read client hello
+SSL_accept:SSLv3/TLS write server hello
+SSL_accept:SSLv3/TLS write change cipher spec
+SSL_accept:TLSv1.3 write encrypted extensions
+SSL_accept:SSLv3/TLS write certificate
+SSL_accept:TLSv1.3 write server certificate verify
+SSL_accept:SSLv3/TLS write finished
+SSL_accept:TLSv1.3 early data
+SSL_accept:TLSv1.3 early data
+SSL_accept:SSLv3/TLS read finished
+SSL_accept:SSLv3/TLS write session ticket
+SSL_accept:SSLv3/TLS write session ticket
+SSL3 alert write:warning:close notify
+SSL3 alert read:warning:close notify

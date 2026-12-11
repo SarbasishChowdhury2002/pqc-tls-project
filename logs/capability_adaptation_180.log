@@ -1,0 +1,1386 @@
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x01
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x01
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+CAPABILITY_ADAPTATION_START
+OPENSSL=OpenSSL 3.5.9 29 Sep 2026
+NETWORK_LOSS=0
+CASE=A_C1_ONLY_P0_M0_B1a
+EXPECTED=SUCCESS SELECTED=C1 NEGOTIATED=x25519
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x01
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M0_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x01
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M0_B1c
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x01
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M0_B2
+EXPECTED=SUCCESS SELECTED=C1 NEGOTIATED=x25519
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x01
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M0_B3
+EXPECTED=SUCCESS SELECTED=C1 NEGOTIATED=x25519
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x01
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M1_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M1_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M1_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M1_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M1_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P0_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M0_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M0_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M0_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M0_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M0_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M1_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M1_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M1_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M1_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M1_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P1_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M0_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M0_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M0_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M0_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M0_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M1_B1a
+EXADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+PECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M1_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M1_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M1_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M1_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=A_C1_ONLY_P2_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x01 IMMEDIATE=0x01 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M0_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M0_B1c
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M0_B2
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M0_B3
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M1_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M1_B1c
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M1_B2
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M1_B3
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P0_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M0_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M0_B1c
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M0_B2
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M0_B3
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M1_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M1_B1c
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M1_B2
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_MADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+1_B3
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x02
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P1_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M0_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M0_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M0_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M0_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M0_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M1_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M1_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M1_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M1_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M1_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M2_B1a
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M2_B1b
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M2_B1c
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M2_B2
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=B_C2_ONLY_P2_M2_B3
+EXPECTED=F1a FAIL_CLOSED=PASS
+SUPPORTED=0x02 IMMEDIATE=0x02 VALID=0x00
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M0_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M1_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P0_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PAADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+SS
+CASE=C_C3_ONLY_P0_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M0_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M1_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P1_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M0_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M1_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=C_C3_ONLY_P2_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x04 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M0_B1a
+EXPECTED=SUCCESS SELECTED=C1 NEGOTIATED=x25519
+SUPPORTED=0x07 IMMEDIATE=0x07 VALID=0x07
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M0_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x0ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+7 VALID=0x07
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x07 VALID=0x07
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x07 VALID=0x07
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x07 VALID=0x07
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M1_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P0_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M0_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M1_B1b
+EXPECTED=SUCCESS SELECTED=C2 NEGOTIATED=X25519MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x06 VALID=0x06
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P1_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M0_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M0_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M0_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M0_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x07 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+PPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M0_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M1_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M1_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M1_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M1_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M1_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M2_B1a
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M2_B1b
+EXPECTED=F1b FAIL_CLOSED=PASS
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M2_B1c
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M2_B2
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+CASE=R_ALL_THREE_P2_M2_B3
+EXPECTED=SUCCESS SELECTED=C3 NEGOTIATED=MLKEM768
+SUPPORTED=0x07 IMMEDIATE=0x04 VALID=0x04
+CASE_RESULT=PASS
+
+CAPABILITY_CASES=180
+CAPABILITY_PASSED=180
+CAPABILITY_FAILED=0
+EXPECTED_F1A=65
+EXPECTED_F1B=41
+EXPECTED_SUCCESSFUL_HANDSHAKES=74
+CAPABILITY_ADAPTATION_RESULT=PASS

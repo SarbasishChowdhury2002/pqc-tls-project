@@ -1,0 +1,52 @@
+PROBE t8_explicit_config (revision r3)
+OPENSSL_VERSION OpenSSL 3.5.9 29 Sep 2026
+LIBSSL_PATH /home/sarbasish/pqc-tls-project/install/openssl-3.5.9/lib64/libssl.so.3
+
+--- Matrix (server x client). DEFAULT = no explicit group call; EXPLICIT = SSL_CTX_set1_groups_list("MLKEM768") ---
+CASE M3  server=MLKEM768        client=MLKEM768        handshake=OK   server_neg=MLKEM768        client_neg=MLKEM768        serverhello_group=0x0201 cb_set_rc=-1 client_offered: 0x0201
+  DIAG server no failure
+  DIAG client no failure
+CASE M4  server=DEFAULT         client=DEFAULT         handshake=OK   server_neg=X25519MLKEM768  client_neg=X25519MLKEM768  serverhello_group=0x11ec cb_set_rc=-1 client_offered: 0x11ec 0x001d 0x0017 0x001e 0x0018 0x0019 0x0100 0x0101
+  DIAG server no failure
+  DIAG client no failure
+CASE M1  server=MLKEM768        client=DEFAULT         handshake=FAIL server_neg=(none)          client_neg=(none)          serverhello_group=0x0000 cb_set_rc=-1 client_offered: 0x11ec 0x001d 0x0017 0x001e 0x0018 0x0019 0x0100 0x0101
+  DIAG server rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=101 "error:0A000065:SSL routines::no suitable key share"
+  DIAG client rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=1040 "error:0A000410:SSL routines::ssl/tls alert handshake failure"
+  CLASSIFY server_failure=NO-SHARED-GROUP client_tls_level_failure=yes client_saw_handshake_failure_alert=yes
+CASE M2  server=DEFAULT         client=MLKEM768        handshake=FAIL server_neg=(none)          client_neg=(none)          serverhello_group=0x0000 cb_set_rc=-1 client_offered: 0x0201
+  DIAG server rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=101 "error:0A000065:SSL routines::no suitable key share"
+  DIAG client rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=1040 "error:0A000410:SSL routines::ssl/tls alert handshake failure"
+  CLASSIFY server_failure=NO-SHARED-GROUP client_tls_level_failure=yes client_saw_handshake_failure_alert=yes
+INFO MLKEM768 code point observed in M3 ServerHello = 0x0201; default client's supported_groups (M4) contains it: NO
+
+--- Spelling: strings given to SSL_set1_groups_list (per-connection API used by the adapter) and SSL_CTX_set1_groups_list ---
+SPELL MLKEM768           (control) SSL_set1_groups_list rc=1 (error queued: no)  SSL_CTX_set1_groups_list rc=1 (error queued: no)  expected rc=1 => OK
+SPELL MLKEM76            (typo)   SSL_set1_groups_list rc=0 (error queued: no)  SSL_CTX_set1_groups_list rc=0 (error queued: no)  expected rc=0 => OK
+SPELL MLKEM786           (typo)   SSL_set1_groups_list rc=0 (error queued: no)  SSL_CTX_set1_groups_list rc=0 (error queued: no)  expected rc=0 => OK
+SPELL MLKEM768X          (typo)   SSL_set1_groups_list rc=0 (error queued: no)  SSL_CTX_set1_groups_list rc=0 (error queued: no)  expected rc=0 => OK
+SPELL X25519MLKEM76      (typo)   SSL_set1_groups_list rc=0 (error queued: no)  SSL_CTX_set1_groups_list rc=0 (error queued: no)  expected rc=0 => OK
+SPELL X25519:MLKEM786    (typo)   SSL_set1_groups_list rc=0 (error queued: no)  SSL_CTX_set1_groups_list rc=0 (error queued: no)  expected rc=0 => OK
+
+--- INFO only (does not affect the verdict) ---
+INFO-1 failed per-connection call inside the callback, rc deliberately ignored; server ctx default = wide list X25519:X25519MLKEM768:MLKEM768
+CASE I1  server=wide+badcb      client=all3            handshake=OK   server_neg=X25519MLKEM768  client_neg=X25519MLKEM768  serverhello_group=0x11ec cb_set_rc=0 client_offered: 0x11ec 0x0201 0x001d
+  DIAG server no failure
+  DIAG client no failure
+INFO-2 same, but the callback uses the forbidden '?' prefix ("?MLKEM76")
+CASE I2  server=wide+?cb        client=all3            handshake=FAIL server_neg=(none)          client_neg=(none)          serverhello_group=0x0000 cb_set_rc=1 client_offered: 0x11ec 0x0201 0x001d
+  DIAG server rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=101 "error:0A000065:SSL routines::no suitable key share"
+  DIAG client rc=-1 SSL_get_error=SSL_ERROR_SSL(1) queued_errors=1
+    [0] lib=20 reason=1040 "error:0A000410:SSL routines::ssl/tls alert handshake failure"
+  CLASSIFY server_failure=NO-SHARED-GROUP client_tls_level_failure=yes client_saw_handshake_failure_alert=yes
+
+AC-2 evidence M1: server_completed=no client_completed=no mlkem768_negotiated=no server_failure=NO-SHARED-GROUP client_tls_level_failure=yes client_saw_handshake_failure_alert=yes => COUNTS as evidence
+AC-2 evidence M2: server_completed=no client_completed=no mlkem768_negotiated=no server_failure=NO-SHARED-GROUP client_tls_level_failure=yes client_saw_handshake_failure_alert=yes => COUNTS as evidence
+AC-1 default group list does not select MLKEM768 (M4 completes and negotiates something else): PASS
+AC-2 MLKEM768 only when configured on both sides (M3 succeeds; M1 and M2 fail as no-shared-group failures with the client receiving the handshake_failure alert): PASS
+AC-3 misspelled names return 0 at SSL and SSL_CTX level, control returns 1: PASS
+T8_RESULT=PASS

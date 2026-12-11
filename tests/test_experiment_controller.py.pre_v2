@@ -1,0 +1,78 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from runner.experiment_controller import run_with_f7_retry, validate_measurements
+
+
+def good_records():
+    client = {
+        "role": "client", "status": "PASS", "handshake_duration_ns": 1200,
+        "cpu_duration_ns": 300, "tcp_info_valid": True, "tcp_segs_in": 4,
+        "tcp_segs_out": 4, "bio_read_bytes": 600, "bio_written_bytes": 700,
+    }
+    server = {
+        "role": "server", "status": "PASS", "group_verified": 1,
+        "handshake_duration_ns": 1100, "cpu_duration_ns": 250,
+        "tcp_info_valid": True, "tcp_segs_in": 4, "tcp_segs_out": 4,
+        "bio_read_bytes": 700, "bio_written_bytes": 600,
+    }
+    return client, server
+
+
+class F7RetryTests(unittest.TestCase):
+    def test_valid_measurements(self):
+        c, s = good_records()
+        self.assertEqual(validate_measurements(c, s), [])
+
+    def test_each_fault_preserves_attempt_and_retries_fresh_seed(self):
+        for fault in ("missing_client_duration", "invalid_client_tcp_info", "missing_server_bio"):
+            with self.subTest(fault=fault), tempfile.TemporaryDirectory() as td:
+                path = Path(td) / "events.jsonl"
+                def fake(attempt_no, seed):
+                    c, s = good_records()
+                    return c, s, {"failure_class": None}
+                result = run_with_f7_retry("trial-1", 8888, fake, path, test_fault=fault)
+                rows = [json.loads(line) for line in path.read_text().splitlines()]
+                self.assertEqual(result["attempts"], 2)
+                self.assertEqual(len(rows), 2)
+                self.assertEqual(rows[0]["failure_class"], "F7")
+                self.assertEqual(rows[0]["attempt_status"], "INVALID")
+                self.assertEqual(rows[1]["failure_class"], None)
+                self.assertEqual(rows[1]["attempt_status"], "PASS")
+                self.assertNotEqual(rows[0]["seed"], rows[1]["seed"])
+                self.assertTrue(rows[0]["fault_injection"])
+                self.assertFalse(rows[1]["fault_injection"])
+
+
+    def test_runner_exception_is_logged_and_retried_as_f7(self):
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "events.jsonl"
+            def flaky(attempt_no, seed):
+                if attempt_no == 1:
+                    raise RuntimeError("synthetic collector failure")
+                return good_records()[0], good_records()[1], {"failure_class": None}
+            result = run_with_f7_retry("trial-3", 111, flaky, path)
+            rows = [json.loads(line) for line in path.read_text().splitlines()]
+            self.assertEqual(len(rows), 2)
+            self.assertEqual(rows[0]["failure_class"], "F7")
+            self.assertEqual(rows[1]["attempt_status"], "PASS")
+            self.assertNotEqual(rows[0]["seed"], rows[1]["seed"])
+
+    def test_tls_failure_is_not_relabelled_f7_when_measurements_valid(self):
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "events.jsonl"
+            def fake(attempt_no, seed):
+                c, s = good_records()
+                c["status"] = "FAIL"
+                s["status"] = "FAIL"
+                return c, s, {"failure_class": "F3a"}
+            result = run_with_f7_retry("trial-2", 999, fake, path)
+            row = json.loads(path.read_text().splitlines()[0])
+            self.assertEqual(result["attempts"], 1)
+            self.assertEqual(row["failure_class"], "F3a")
+            self.assertEqual(row["attempt_status"], "FAIL")
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

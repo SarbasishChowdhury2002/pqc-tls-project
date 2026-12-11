@@ -1,0 +1,5 @@
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+CH2_MUTATION_REJECTED_UNEXPECTED_LAYOUT

@@ -1,0 +1,12 @@
+F3d second ClientHello mutation test
+UTC_TIMESTAMP=2026-12-09T08:46:15Z
+RESULT=PASS
+OPENSSL=3.5.9
+PRODUCTION_ADAPTER_SHA256:
+9afd721f908dcb1e9a90f1a0f8fafae6c3fa0d28029622b986f768b76b54a22c  src/tls_adapter.c
+TEST_SOURCE_SHA256:
+72665af1b928174bdf5fdd2dd7839a822619ec4a59626b1eaca0d59d3607bab0  tests/test_f3d_hrr_mutation.c
+TEST_BINARY_SHA256:
+030d596f54a2ff78cd7cf2531bfff5e34996de736215802c261bdc6c3947eefe  build/test_f3d_hrr_mutation
+TEST_LOG_SHA256:
+0d7f85ae1b96deecb1bc9bb2e1f02e1d7424223208d4cd0251c05f191e3fe787  logs/f3d_hrr_mutation_final.log

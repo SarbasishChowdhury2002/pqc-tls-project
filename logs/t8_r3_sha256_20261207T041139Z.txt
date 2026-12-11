@@ -1,0 +1,8 @@
+T-8 R3 evidence manifest
+UTC: 20261207T041139Z
+Result: PASS
+Probe exit: 0
+
+b42d1b4ed2fcf64a9bf8b85d178a054da2dc20939532543940d18cc288faa306  probes/t8_explicit_config_r3.c
+6255f52bfeed2337e6f4e4b4bfa3e45215b851a71d3add59cf8d3e87cdac3c04  build/t8_explicit_config_r3
+37d7051a394823c92060df9d96a73472e3455bdf35228bfc2a7178f4b05d3a72  logs/t8_explicit_config_r3_20261207T041040Z.log

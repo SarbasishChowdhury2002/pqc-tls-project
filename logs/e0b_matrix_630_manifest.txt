@@ -1,0 +1,18 @@
+Milestone: E0-B expanded adapter matrix
+Date: 2026-12-08
+OpenSSL: 3.5.9
+Cases: 630
+Passed: 630
+Failed: 0
+HRR handshakes: 132
+Expected F1a: 180
+Expected F1b: 158
+Measured n(C): C1=4,C2=5,C3=5
+Positive selector input: p=0.01
+Network packet loss: 0
+Result: PASS
+
+8a19bc09e5d36f6a8f22e3ab9008f1e13d6049a35ecb8276a662ef21f50a8270  tests/test_tls_adapter_matrix.c
+16665cb1c18f842fe9906009e2db5225673b391bc89e33969d7223fa8682290a  tests/test_tls_adapter_matrix.c.pre_e0b_630
+9e76d850f1eabd11dfe428c1ee5cf3307093af8ea16ba25414edb199e9d8f150  build/test_tls_adapter_matrix_e0b
+15cb063bc64b9adb703807b82da7d35ab7043dd8b3179ffe4806254c4583d9df  logs/e0b_matrix_630.log

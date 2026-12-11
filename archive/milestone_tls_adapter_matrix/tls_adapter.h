@@ -1,0 +1,53 @@
+#ifndef PQC_TLS_ADAPTER_H
+#define PQC_TLS_ADAPTER_H
+
+#include <openssl/ssl.h>
+
+#include "selector.h"
+
+struct pqc_tls_adapter_config {
+    enum pqc_policy policy;
+    enum pqc_migration migration;
+    enum pqc_mode mode;
+    double loss_probability;
+    const unsigned int *n_segments;
+};
+
+/* Call once during single-threaded startup, before creating SSL objects. */
+int pqc_tls_adapter_init(void);
+
+/* Install the ClientHello callback on a server SSL_CTX. */
+int pqc_tls_adapter_install(
+    SSL_CTX *ctx,
+    const struct pqc_tls_adapter_config *config
+);
+
+struct pqc_tls_connection_state {
+    int callback_count;
+    int selected_config;
+    int failed;
+    int failure_alert;
+
+    pqc_mask_t supported_first;
+    pqc_mask_t immediate_first;
+    pqc_mask_t valid_first;
+
+    pqc_mask_t supported_second;
+    int second_client_hello_seen;
+};
+
+/* Borrowed pointer; valid until the SSL object is freed. */
+const struct pqc_tls_connection_state *
+pqc_tls_adapter_get_state(const SSL *ssl);
+
+/*
+ * Call only after a successful TLS handshake.
+ * Checks both OpenSSL negotiated-group reporting interfaces.
+ * negotiated_nid receives an OpenSSL NID, NOT a TLS NamedGroup ID.
+ */
+int pqc_tls_adapter_verify_negotiated(
+    SSL *ssl,
+    long *negotiated_nid
+);
+
+#endif

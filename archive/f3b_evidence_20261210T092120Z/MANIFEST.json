@@ -1,0 +1,58 @@
+{
+  "controller_sha256_expected": "1d4ff412c46358f084c0ac59c1614746a3eaa0f21746e070dae3ceae4204c672",
+  "created_utc": "20261210T092120Z",
+  "files": {
+    "controller_regression_tests.py": {
+      "sha256": "138ef8e984cec355094df99c206c490b8189d9f6038a150226acb490880afcd3",
+      "size_bytes": 4141,
+      "source": "/home/sarbasish/Downloads/test_f3b_controller.py"
+    },
+    "experiment_binary": {
+      "sha256": "e1906b2301eaf55635327dfcefb270cce2ed2c07e2c0c0e51729286256e0d1d2",
+      "size_bytes": 32648,
+      "source": "/home/sarbasish/pqc-tls-project/build/experiment_trial"
+    },
+    "installed_controller.py": {
+      "sha256": "1d4ff412c46358f084c0ac59c1614746a3eaa0f21746e070dae3ceae4204c672",
+      "size_bytes": 27771,
+      "source": "/home/sarbasish/pqc-tls-project/runner/experiment_controller.py"
+    },
+    "live_telemetry.jsonl": {
+      "sha256": "8c6b64c6959656d8f4b13a4370b64f5217f84debe2620d9888fff6692a91735d",
+      "size_bytes": 3631,
+      "source": "/home/sarbasish/pqc-tls-project/logs/f3b_controller_live_20261210.jsonl"
+    },
+    "patched_controller_reference.py": {
+      "sha256": "1d4ff412c46358f084c0ac59c1614746a3eaa0f21746e070dae3ceae4204c672",
+      "size_bytes": 27771,
+      "source": "/home/sarbasish/Downloads/experiment_controller_f3b_patched.py"
+    },
+    "pre_f3b_controller_backup.py": {
+      "sha256": "b0a5887a77d06b7a699bb9d97d1c51778163786cc939ae42bf23203b0c195e8c",
+      "size_bytes": 23957,
+      "source": "/home/sarbasish/pqc-tls-project/runner/experiment_controller.py.pre_f3b_backup"
+    },
+    "standalone_f3b_archive.tar.gz": {
+      "sha256": "419158c25c9c8c514793d6fd6003d19a0031553f45dd052133a0895262f50781",
+      "size_bytes": 12699,
+      "source": "/home/sarbasish/pqc-tls-project/archive/f3b_handshake_deadline_milestone.tar.gz"
+    }
+  },
+  "live_test": {
+    "client_server_returncode": -9,
+    "dataset_class": "compliance",
+    "leftover_tls_processes": "none",
+    "loss_probability": 0,
+    "migration": "M0",
+    "mode": "B2",
+    "observed_attempts": 1,
+    "observed_elapsed_seconds": 0.207125937,
+    "observed_failure_class": "F3b",
+    "policy": "P0",
+    "process_timeout_seconds": 0.2,
+    "qdisc_cleanup": "noqueue on both interfaces",
+    "rtt_ms": 300
+  },
+  "milestone": "F3b controller timeout and reproducibility evidence",
+  "scope_note": "Live controller timeout and cleanup evidence. This run does not independently prove ClientHello callback execution; the standalone F3b test provides that evidence."
+}

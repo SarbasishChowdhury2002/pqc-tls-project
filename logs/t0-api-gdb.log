@@ -1,0 +1,9 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Program received signal SIGSEGV, Segmentation fault.
+0x00007ffff7ed76e7 in SSL_get0_group_name () from /home/sarbasish/pqc-tls-project/install/openssl-3.5.9/lib64/libssl.so.3
+#0  0x00007ffff7ed76e7 in SSL_get0_group_name () from /home/sarbasish/pqc-tls-project/install/openssl-3.5.9/lib64/libssl.so.3
+No symbol table info available.
+#1  0x00005555555555e4 in main ()
+No symbol table info available.

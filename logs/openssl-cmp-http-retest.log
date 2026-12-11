@@ -1,0 +1,21 @@
+"make" depend && "make" _tests
+make[1]: Entering directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'
+make[1]: Leaving directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'
+make[1]: Entering directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'
+"make" run_tests
+make[2]: Entering directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'
+( SRCTOP=. \
+  BLDTOP=. \
+  PERL="/usr/bin/perl" \
+  FIPSKEY="f4556650ac31d35461610bac4ed81b1a181b2d8a43ea2854cbae22ca74560813" \
+  EXE_EXT= \
+  /usr/bin/perl ./test/run_tests.pl test_cmp_http )
+00-prep_fipsmodule_cnf.t .. skipped: FIPS module config file only supported in a fips build
+Files=1, Tests=0,  0 wallclock secs ( 0.00 usr  0.00 sys +  0.08 cusr  0.01 csys =  0.09 CPU)
+Result: NOTESTS
+80-test_cmp_http.t .. ok
+All tests successful.
+Files=1, Tests=6, 29 wallclock secs ( 0.18 usr  0.01 sys +  9.54 cusr  3.74 csys = 13.47 CPU)
+Result: PASS
+make[2]: Leaving directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'
+make[1]: Leaving directory '/home/sarbasish/pqc-tls-project/build/openssl-3.5.9'

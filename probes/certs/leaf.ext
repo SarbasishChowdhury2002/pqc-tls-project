@@ -1,0 +1,4 @@
+subjectAltName=DNS:probe.test
+basicConstraints=CA:FALSE
+keyUsage=digitalSignature
+extendedKeyUsage=serverAuth

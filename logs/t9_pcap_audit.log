@@ -1,0 +1,5 @@
+PCAP_LINKTYPE=1
+PCAP_PACKETS=0
+T9_PCAP_FLOWS=0
+T9_PCAP_RESULT=FAIL
+Reason: expected exactly six TCP connections on port 44341

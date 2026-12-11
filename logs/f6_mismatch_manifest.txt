@@ -1,0 +1,21 @@
+F6 SELECTOR-TO-NEGOTIATED-GROUP MISMATCH TEST
+DATE_UTC=2026-12-09T09:02:58Z
+OPENSSL=OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.5.9 29 Sep 2026)
+RESULT=PASS
+SMOKE_CASES=5
+SMOKE_PASSED=5
+SMOKE_FAILED=0
+FAULT_MODEL=post-handshake corruption of recorded selected_config
+ACTUAL_NEGOTIATED_GROUP=x25519
+INJECTED_SELECTED_CONFIG=C3
+VERIFIER_RESULT=0
+TRIAL_ACCEPTED=0
+RESTORED_CONTROL=PASS
+SCOPE=verifier negative control; not an OpenSSL internal negotiation fault
+
+SHA256:
+83a4fef8a6d8562cc0a9941a8031f4099f2ec239d89ff39b60d47b8288012cbb  tests/test_f6_mismatch.c
+a8a72af0243ec9b984192bc35a37725d552e5c4b019b8b468867079d90fa6dbb  build/test_f6_mismatch
+2c2e6d7bc60366366a10b5f7b1627cde4b480b8aaa5c3ebec4d59d76b208f78a  logs/f6_mismatch_test.log
+9afd721f908dcb1e9a90f1a0f8fafae6c3fa0d28029622b986f768b76b54a22c  src/tls_adapter.c
+50cf8415e0f7a8c95d6610cb691ddf7bebdd044e9bf5aeda86f8ca246a7c1b97  src/tls_adapter.h

@@ -1,0 +1,10 @@
+{"qlog_version":"0.3","qlog_format":"JSON-SEQ","title":"quic_multistream_test: script 75","trace":{"common_fields":{"time_format":"delta","protocol_type":["QUIC"],"system_info":{"process_id":111016}},"vantage_point":{"type":"client","name":"OpenSSL/3.5.9 (linux-x86_64)"}}}
+{"name":"transport:parameters_set","data":{"owner":"local","disable_active_migration":true,"initial_source_connection_id":"","max_idle_timeout":30000,"max_udp_payload_size":1200,"active_connection_id_limit":2,"max_ack_delay":25,"initial_max_data":786432,"initial_max_stream_data_bidi_local":524288,"initial_max_stream_data_bidi_remote":524288,"initial_max_stream_data_uni":524288,"initial_max_streams_bidi":100,"initial_max_streams_uni":100},"time":1795669104643}
+{"name":"connectivity:connection_state_updated","data":{"state":"attempted"},"time":0}
+{"name":"connectivity:connection_started","data":{"protocol":"quic","dst_cid":"4178278f266a55cb"},"time":0}
+{"name":"transport:packet_sent","data":{"header":{"packet_type":"initial","packet_number":0,"dcid":"4178278f266a55cb","scid":""},"datagram_id":0,"frames":[{"frame_type":"crypto","offset":0,"payload_length":1158,"length":4}]},"time":0}
+{"name":"transport:packet_sent","data":{"header":{"packet_type":"initial","packet_number":1,"dcid":"4178278f266a55cb","scid":""},"datagram_id":1,"frames":[{"frame_type":"crypto","offset":1158,"payload_length":331,"length":5},{"frame_type":"padding","payload_length":826,"length":826}]},"time":0}
+{"name":"connectivity:connection_closed","data":{"owner":"local","connection_code":"connection_refused","reason":"unsupported protocol version"},"time":1}
+{"name":"connectivity:connection_state_updated","data":{"state":"closing"},"time":0}
+{"name":"transport:packet_sent","data":{"header":{"packet_type":"initial","packet_number":2,"dcid":"4178278f266a55cb","scid":""},"datagram_id":2,"frames":[{"frame_type":"connection_close","error_space":"transport","error_code_value":2,"reason":"unsupported protocol version","length":32},{"frame_type":"padding","payload_length":1130,"length":1130}]},"time":0}
+{"name":"connectivity:connection_state_updated","data":{"state":"closed"},"time":3072}

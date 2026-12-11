@@ -1,0 +1,24 @@
+=== OpenSSL version ===
+OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)
+built on: Thu Nov 26 04:30:47 2026 UTC
+platform: linux-x86_64
+options:  bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DNDEBUG
+OPENSSLDIR: "/home/sarbasish/pqc-tls-project/install/openssl-3.5.9/ssl"
+ENGINESDIR: "/home/sarbasish/pqc-tls-project/install/openssl-3.5.9/lib64/engines-3"
+MODULESDIR: "/home/sarbasish/pqc-tls-project/install/openssl-3.5.9/lib64/ossl-modules"
+Seeding source: os-specific
+CPUINFO: OPENSSL_ia32cap=0x7ffaf3ffffebffff:0x98c027bc239c27eb:0x00400810fc1cc410:0x0000000000040000:0x0000000000000000
+=== Generating private test root ===
+=== Generating ECDSA P-256 leaf ===
+Certificate request self-signature ok
+subject=CN=probe.test
+=== Certificate hashes ===
+f84ac850eadfb2ef3205d4b123c0940e957c855a849c66255059e32ae89a58c1  leaf.pem
+f8028486221cb27839016fbd93a5b678937007df35617ae85c3cc0de769e7309  leaf.key
+8b1a862cb971ac1700697abb5507c319372fdb1e2075ff37561e0276aefa3fa5  root.pem
+=== Private-key permissions ===
+600 root.key
+600 leaf.key
+=== Certificate generation successful ===
+Certificate directory: /home/sarbasish/pqc-tls-project/probes/certs

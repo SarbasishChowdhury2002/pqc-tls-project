@@ -1,0 +1,44 @@
+T2_VARIANT_A_START
+OpenSSL_runtime=OpenSSL 3.5.9 29 Sep 2026
+
+===== CASE C1 =====
+target_group=X25519
+server_context_default=X25519MLKEM768
+client_groups=X25519:X25519MLKEM768:MLKEM768
+CALLBACK target=X25519 count=1 set_groups_result=1
+CLIENT_HANDSHAKE_SUCCESS
+SERVER_HANDSHAKE_SUCCESS
+callback_count=1
+set_groups_result=1
+actual_negotiated_group=x25519
+CASE_RESULT=PASS
+
+===== CASE C2 =====
+target_group=X25519MLKEM768
+server_context_default=X25519
+client_groups=X25519MLKEM768:X25519:MLKEM768
+CALLBACK target=X25519MLKEM768 count=1 set_groups_result=1
+CLIENT_HANDSHAKE_SUCCESS
+SERVER_HANDSHAKE_SUCCESS
+callback_count=1
+set_groups_result=1
+actual_negotiated_group=X25519MLKEM768
+CASE_RESULT=PASS
+
+===== CASE C3 =====
+target_group=MLKEM768
+server_context_default=X25519MLKEM768
+client_groups=MLKEM768:X25519MLKEM768:X25519
+CALLBACK target=MLKEM768 count=1 set_groups_result=1
+CLIENT_HANDSHAKE_SUCCESS
+SERVER_HANDSHAKE_SUCCESS
+callback_count=1
+set_groups_result=1
+actual_negotiated_group=MLKEM768
+CASE_RESULT=PASS
+
+===== T2 SUMMARY =====
+C1=PASS
+C2=PASS
+C3=PASS
+T2_VARIANT_A_RESULT=PASS

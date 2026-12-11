@@ -1,0 +1,1570 @@
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x01
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x01
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=OK valid=0x01
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x01 immediate=0x01 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x01 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x02 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x02 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x03
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x03
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x02
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=OK valid=0x02
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x03 immediate=0x02 selector_status=F1a valid=0x00
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x03 valid=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x04 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x04 immediate=0x04 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x05
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=225 supported=0x05 policy=0 migration=1 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=226 supported=0x05 policy=0 migration=1 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=227 supported=0x05 policy=0 migration=1 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=228 supported=0x05 policy=0 migration=1 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=231 supported=0x05 policy=0 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=232 supported=0x05 policy=0 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=233 supported=0x05 policy=0 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=234 supported=0x05 policy=0 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=237 supported=0x05 policy=1 migration=0 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=238 supported=0x05 policy=1 migration=0 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=239 supported=0x05 policy=1 migration=0 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=240 supported=0x05 policy=1 migration=0 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=243 supported=0x05 policy=1 migration=1 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=244 supported=0x05 policy=1 migration=1 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=245 supported=0x05 policy=1 migration=1 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=246 supported=0x05 policy=1 migration=1 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=249 supported=0x05 policy=1 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=250 supported=0x05 policy=1 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=251 supported=0x05 policy=1 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=252 supported=0x05 policy=1 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=255 supported=0x05 policy=2 migration=0 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=256 supported=0x05 policy=2 migration=0 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=257 supported=0x05 policy=2 migration=0 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=258 supported=0x05 policy=2 migration=0 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=261 supported=0x05 policy=2 migration=1 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=262 supported=0x05 policy=2 migration=1 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=263 supported=0x05 policy=2 migration=1 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=264 supported=0x05 policy=2 migration=1 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x05 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=267 supported=0x05 policy=2 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=268 supported=0x05 policy=2 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=269 supported=0x05 policy=2 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=270 supported=0x05 policy=2 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=285 supported=0x06 policy=0 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=286 supported=0x06 policy=0 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=287 supported=0x06 policy=0 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=288 supported=0x06 policy=0 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=303 supported=0x06 policy=1 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=304 supported=0x06 policy=1 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=305 supported=0x06 policy=1 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=306 supported=0x06 policy=1 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=309 supported=0x06 policy=2 migration=0 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=310 supported=0x06 policy=2 migration=0 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=311 supported=0x06 policy=2 migration=0 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=312 supported=0x06 policy=2 migration=0 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=315 supported=0x06 policy=2 migration=1 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=316 supported=0x06 policy=2 migration=1 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=317 supported=0x06 policy=2 migration=1 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=318 supported=0x06 policy=2 migration=1 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x06 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=321 supported=0x06 policy=2 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=322 supported=0x06 policy=2 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=323 supported=0x06 policy=2 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x06 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=324 supported=0x06 policy=2 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x07
+ADAPTER_SELECTION status=OK selected=0
+ADAPTER_SET_GROUP selected_name=X25519 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=339 supported=0x07 policy=0 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=340 supported=0x07 policy=0 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=341 supported=0x07 policy=0 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=342 supported=0x07 policy=0 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x06
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x06
+ADAPTER_SELECTION status=OK selected=1
+ADAPTER_SET_GROUP selected_name=X25519MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=357 supported=0x07 policy=1 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=358 supported=0x07 policy=1 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=359 supported=0x07 policy=1 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=360 supported=0x07 policy=1 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=363 supported=0x07 policy=2 migration=0 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=364 supported=0x07 policy=2 migration=0 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=365 supported=0x07 policy=2 migration=0 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=366 supported=0x07 policy=2 migration=0 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=369 supported=0x07 policy=2 migration=1 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=370 supported=0x07 policy=2 migration=1 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=371 supported=0x07 policy=2 migration=1 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=372 supported=0x07 policy=2 migration=1 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=F1b selected=-1
+ADAPTER_FAILURE callback_count=1 alert=40 selected_config=-1 supported=0x07 valid=0x04
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=375 supported=0x07 policy=2 migration=2 mode=2 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=376 supported=0x07 policy=2 migration=2 mode=3 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=377 supported=0x07 policy=2 migration=2 mode=4 p=0.0000 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x07 immediate=0x02 selector_status=OK valid=0x04
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+ADAPTER_CALLBACK_ENTER count=2
+MATRIX_MISMATCH case=378 supported=0x07 policy=2 migration=2 mode=4 p=0.0100 expected=2 server=1 client=1 selected=2 callbacks=2 failed=0 valid=0x04 immediate=0x00
+TLS_ADAPTER_MATRIX_START
+OPENSSL=OpenSSL 3.5.9 29 Sep 2026
+N_SEGMENTS_FIXTURE=C1:5,C2:7,C3:9
+FIXTURE_STATUS=SYNTHETIC_NOT_MEASURED
+MATRIX_TOTAL=378
+MATRIX_PASSED=306
+MATRIX_FAILED=72
+MATRIX_HRR_HANDSHAKES=13
+TLS_ADAPTER_MATRIX_RESULT=FAIL

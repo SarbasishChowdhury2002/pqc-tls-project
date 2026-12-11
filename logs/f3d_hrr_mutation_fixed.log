@@ -1,0 +1,20 @@
+ADAPTER_CALLBACK_ENTER count=1
+ADAPTER_MASKS supported=0x05 immediate=0x01 selector_status=OK valid=0x05
+ADAPTER_SELECTION status=OK selected=2
+ADAPTER_SET_GROUP selected_name=MLKEM768 result=1
+RELAY_CH record_len=1374 record_type=22 record_version=0303 payload_len=1369 handshake_type=1 handshake_len=1365
+EXT_DIAG pos=75 type=0x000b len=4 data=79 end=1365 remaining=1286\nEXT_DIAG pos=83 type=0x000a len=6 data=87 end=1365 remaining=1278\nEXT_DIAG pos=91 type=0x0023 len=0 data=95 end=1363 remaining=1268\nEXT_DIAG pos=95 type=0x0016 len=0 data=99 end=1363 remaining=1264\nEXT_DIAG pos=99 type=0x0017 len=0 data=103 end=1363 remaining=1260\nEXT_DIAG pos=103 type=0x000d len=42 data=107 end=1363 remaining=1256\nEXT_DIAG pos=149 type=0x002b len=3 data=153 end=1363 remaining=1210\nEXT_DIAG pos=156 type=0x002d len=2 data=160 end=1363 remaining=1203\nEXT_DIAG pos=162 type=0x0033 len=1190 data=166 end=1363 remaining=1197\nEXT_DIAG pos=1356 type=0x001b len=3 data=1360 end=1363 remaining=3\nF3D_HRR_MUTATION_START
+OPENSSL=OpenSSL 3.5.9 29 Sep 2026
+RELAY_CH2_MUTATED=1 REMOVED_GROUP=0x0201
+ADAPTER_CALLBACK_ENTER count=2
+ADAPTER_FAILURE callback_count=2 alert=40 selected_config=2 supported=0x05 valid=0x05
+SERVER_RESULT=-1 CLIENT_RESULT=-1
+CALLBACK_COUNT=2
+SELECTED_CONFIG=2
+FAILED=1 FAILURE_ALERT=40
+SUPPORTED_FIRST=0x05 SUPPORTED_SECOND=0x01
+SECOND_CLIENT_HELLO=1
+RELAY_CLIENT_HELLOS=2
+RELAY_MUTATIONS=1
+RELAY_ERRORS=0
+F3D_RESULT=PASS

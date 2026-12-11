@@ -1,0 +1,9 @@
+Test: E3 P4 extreme-loss B3 TLS adapter integration
+Mode: B3
+Loss probability: 0.999999
+Network packet loss: 0
+Cases: 63
+Exit status: 0
+a08f4b65ff84ec67691420a2753ec4bdadf9603f7b54d108ca3d71f17dd33fb1  tests/test_tls_adapter_extreme_loss.c
+034007e4a430ee2bee92ce6f18892b9b392e2d7ec664f6dee0a2173181de3886  build/test_tls_adapter_extreme_loss
+ae806a911c34af91d5c669a9d51c4414d5da40c80a71d269c6858db2c28662d5  logs/e3_b3_extreme_loss_20261211T101457Z.log

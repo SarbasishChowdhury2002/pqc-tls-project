@@ -1,0 +1,7 @@
+MILESTONE=F3B_HANDSHAKE_DEADLINE
+DATE_UTC=2026-12-09T09:20:11Z
+DEADLINE_MS=200
+EXPECTED=timeout; incomplete handshake; trial rejected
+9b2d8f4b69d4d27ad2f99b02d619bb0494d2839ff96a1f6a48150a5e54433879  tests/test_f3b_handshake_deadline.c
+21dfe7719e60ae233f450f6c67ae823eb8e9954e7ba022d13ef5fbbd05ba28b1  build/test_f3b_handshake_deadline
+06ea6dae2e889487c0671e399fe4ad134c3326ce191ffdbfdfe2f4bbea639e84  logs/f3b_handshake_deadline.log
