@@ -153,6 +153,8 @@ def run_with_f7_retry(
                 (client.get("status") == "PASS" and server.get("status") == "PASS"
                  and client.get("group") != server.get("group"))):
             failure_class = "F6"
+        elif execution.get("failure_class") == "F2":
+            failure_class = "F2"
         elif execution.get("failure_class") == "F3b":
             # A deadline-censored handshake remains F3b, not an instrumentation
             # defect merely because a killed process could not flush measurements.
