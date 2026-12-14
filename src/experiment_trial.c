@@ -288,7 +288,7 @@ finish:
     emit_result("client", ok, ssl_result, verify_result, group,
         -1, 0, 0, group_ok,
         t1 >= t0 ? t1 - t0 : 0, c1 >= c0 ? c1 - c0 : 0,
-        br, bw, tcp_valid, segs_in, segs_out);
+        br, bw, tcp_valid, segs_in, segs_out, NULL);
     if (ssl) SSL_free(ssl);
     if (ctx) SSL_CTX_free(ctx);
     if (fd >= 0) close(fd);
