@@ -92,6 +92,8 @@ def run_with_f7_retry(
     max_attempts: int = 2,
     test_fault: str | None = None,
     dataset_class: str = "compliance",
+    is_warmup: bool = False,
+    trial_context: dict | None = None,
 ) -> dict:
     """Run attempt(s), append every attempt, retry F7 with a fresh seed."""
     rng = random.Random(initial_seed)
@@ -172,7 +174,8 @@ def run_with_f7_retry(
             "attempt": attempt_no,
             "seed": seed,
             "fault_injection": injected,
-            "is_warmup": False,
+            "is_warmup": is_warmup,
+            "trial_context": trial_context,
             "dataset_class": dataset_class,
             "seed_semantics": "attempt_seed_SHA256_derived_directional_netem_PRNG_seeds; replay_conditional_on_identical_packet_order",
             "netem_client_seed": execution.get("netem_client_seed"),
