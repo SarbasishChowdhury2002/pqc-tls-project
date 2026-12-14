@@ -148,7 +148,12 @@ def run_with_f7_retry(
             and client.get("group") == server.get("group")
         )
         failure_class = None
-        if execution.get("failure_class") == "F3b":
+        if (execution.get("failure_class") == "F6" or
+                (server.get("ssl_result") == 1 and server.get("group_verified") != 1) or
+                (client.get("status") == "PASS" and server.get("status") == "PASS"
+                 and client.get("group") != server.get("group"))):
+            failure_class = "F6"
+        elif execution.get("failure_class") == "F3b":
             # A deadline-censored handshake remains F3b, not an instrumentation
             # defect merely because a killed process could not flush measurements.
             failure_class = "F3b"
@@ -157,7 +162,7 @@ def run_with_f7_retry(
         elif execution.get("failure_class") == "F7" or measurement_errors:
             failure_class = "F7"
         elif not tls_ok:
-            failure_class = execution.get("failure_class", "F3a")
+            failure_class = execution.get("failure_class") or "F3a"
 
         record = {
             "schema_version": "1.0",
@@ -172,7 +177,7 @@ def run_with_f7_retry(
             "netem_server_seed": execution.get("netem_server_seed"),
             "netem_client_qdisc_readback": execution.get("netem_client_qdisc_readback"),
             "netem_server_qdisc_readback": execution.get("netem_server_qdisc_readback"),
-            "attempt_status": "INVALID" if failure_class in ("F7", "HARNESS_ERROR") else ("PASS" if tls_ok else "FAIL"),
+            "attempt_status": "INVALID" if failure_class in ("F2", "F6", "F7", "HARNESS_ERROR") else ("PASS" if tls_ok and failure_class is None else "FAIL"),
             "failure_class": failure_class,
             "measurement_errors": measurement_errors,
             "client": client,
@@ -508,7 +513,7 @@ def real_attempt(args, port: int, attempt_no: int, seed: int) -> tuple[dict, dic
 def cmd_run(args) -> int:
     if args.trials < 1 or args.trials > 100000:
         raise ValueError("trials must be 1..100000")
-    if args.loss < 0 or args.loss >= 1:
+    if not 0 <= args.loss < 1:
         raise ValueError("loss must satisfy 0 <= p < 1")
     if args.mode == "B3" and args.loss > 0 and any(n <= 0 for n in args.n_segments):
         raise ValueError("B3 with positive loss requires positive n(C) values")
@@ -517,6 +522,9 @@ def cmd_run(args) -> int:
             raise ValueError("--test-fault is restricted to dataset-class compliance")
         if args.trials != 1:
             raise ValueError("--test-fault requires exactly one trial")
+    # Confirmatory execution remains locked until protocol freeze and RA-1 exist.
+    if args.dataset_class.startswith("confirmatory_"):
+        raise ValueError("confirmatory execution locked: readiness gates incomplete")
     output = Path(args.output)
     rng = random.Random(args.schedule_seed)
     run_id = str(uuid.uuid4())
@@ -534,6 +542,9 @@ def cmd_run(args) -> int:
         "seed_semantics": "attempt_seed_SHA256_derived_directional_netem_PRNG_seeds; replay_conditional_on_identical_packet_order",
         "seed_derivation": "SHA256(pqc-tls-netem-v1\0 || decimal_attempt_seed || 0\0 || direction) first_64_bits_big_endian; zero_mapped_to_one",
     }
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb"):
+        pass
     append_record(output, {"record_type": "run_manifest", **env})
     summaries = []
     for i in range(args.trials):
@@ -574,6 +585,8 @@ def cmd_run(args) -> int:
         )
         summaries.append(summary)
         print(json.dumps(summary, sort_keys=True), flush=True)
+        if summary["failure_class"] in ("F2", "F6", "F7", "HARNESS_ERROR"):
+            return 2
     return 0 if all(s["final_status"] == "PASS" for s in summaries) else 1
 
 
