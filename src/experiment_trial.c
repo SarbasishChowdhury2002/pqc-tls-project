@@ -90,19 +90,38 @@ static void emit_result(
     const char *role, int ok, int ssl_result, long verify_result,
     const char *group, int selected, int callbacks, int hrr, int group_verified,
     uint64_t duration_ns, uint64_t cpu_ns, uint64_t bio_read, uint64_t bio_written,
-    int tcp_valid, unsigned int segs_in, unsigned int segs_out)
+    int tcp_valid, unsigned int segs_in, unsigned int segs_out,
+    const struct pqc_tls_connection_state *state)
 {
     printf("{\"role\":\"%s\",\"status\":\"%s\",\"ssl_result\":%d,"
            "\"verify_result\":%ld,\"group\":\"%s\",\"selected_config\":%d,"
            "\"callback_count\":%d,\"hrr\":%d,\"group_verified\":%d,"
            "\"handshake_duration_ns\":%llu,\"cpu_duration_ns\":%llu,"
            "\"bio_read_bytes\":%llu,\"bio_written_bytes\":%llu,"
-           "\"tcp_info_valid\":%s,\"tcp_segs_in\":%u,\"tcp_segs_out\":%u}\n",
+           "\"tcp_info_valid\":%s,\"tcp_segs_in\":%u,\"tcp_segs_out\":%u",
            role, ok ? "PASS" : "FAIL", ssl_result, verify_result,
            group ? group : "", selected, callbacks, hrr, group_verified,
            (unsigned long long)duration_ns, (unsigned long long)cpu_ns,
            (unsigned long long)bio_read, (unsigned long long)bio_written,
            tcp_valid ? "true" : "false", segs_in, segs_out);
+    if (state && state->config_snapshot_valid) {
+        printf(",\"decision\":{\"policy\":%d,\"migration\":%d,\"mode\":%d,"
+               "\"loss_probability\":%.17g,\"n_segments\":[%u,%u,%u],"
+               "\"supported\":%u,\"immediate\":%u,\"valid\":%u,"
+               "\"ranked\":[",
+               (int)state->config_snapshot.policy,
+               (int)state->config_snapshot.migration,
+               (int)state->config_snapshot.mode,
+               state->config_snapshot.loss_probability,
+               state->n_segments_snapshot[0], state->n_segments_snapshot[1],
+               state->n_segments_snapshot[2], (unsigned)state->supported_first,
+               (unsigned)state->immediate_first, (unsigned)state->valid_first);
+        for (unsigned i = 0; i < state->ranked_count && i < 3; ++i)
+            printf("%s%d", i ? "," : "", state->ranked_candidates[i]);
+        printf("],\"alternative_count\":%u,\"failed\":%d,\"failure_alert\":%d}",
+               state->alternative_count, state->failed, state->failure_alert);
+    }
+    puts("}");
     fflush(stdout);
 }
 
@@ -198,7 +217,7 @@ finish:
         state ? state->callback_count : 0,
         state ? state->second_client_hello_seen : 0, group_ok,
         t1 >= t0 ? t1 - t0 : 0, c1 >= c0 ? c1 - c0 : 0,
-        br, bw, tcp_valid, segs_in, segs_out);
+        br, bw, tcp_valid, segs_in, segs_out, state);
     if (ssl) SSL_free(ssl);
     if (fd >= 0) close(fd);
     if (listener >= 0) close(listener);
