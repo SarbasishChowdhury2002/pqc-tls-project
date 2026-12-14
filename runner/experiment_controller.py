@@ -553,8 +553,9 @@ def cmd_run(args) -> int:
     append_record(output, {"record_type": "run_manifest", **env})
     summaries = []
     for i in range(args.trials):
-        trial_id = f"{run_id}-{i+1:06d}"
-        initial_seed = rng.getrandbits(63)
+        context = getattr(args, "trial_context", None)
+        trial_id = str(context["trial_id"]) if context else f"{run_id}-{i+1:06d}"
+        initial_seed = context["attempt_seed"] if context else rng.getrandbits(63)
         port = args.port_base + (i % 1000)
         def runner(attempt_no, seed):
             client_seed, server_seed = derive_netem_seeds(seed)
@@ -586,7 +587,8 @@ def cmd_run(args) -> int:
                 clear_netem(args)
         summary = run_with_f7_retry(
             trial_id, initial_seed, runner, output,
-            max_attempts=2, test_fault=args.test_fault, dataset_class=args.dataset_class
+            max_attempts=2, test_fault=args.test_fault, dataset_class=args.dataset_class,
+            is_warmup=bool(context and context["is_warmup"]), trial_context=context
         )
         summaries.append(summary)
         print(json.dumps(summary, sort_keys=True), flush=True)
