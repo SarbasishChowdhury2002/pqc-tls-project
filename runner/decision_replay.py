@@ -1,0 +1,65 @@
+"""Independent replay of successful E1-primary decisions; no selector imports."""
+import argparse
+import json
+import math
+
+GROUPS = ("x25519", "x25519mlkem768", "mlkem768")
+
+def replay(d):
+    policy, migration, mode = (d[k] for k in ("policy", "migration", "mode"))
+    supported, immediate = d["supported"], d["immediate"]
+    p, n = d["loss_probability"], d["n_segments"]
+    if any(type(v) is not int for v in (policy, migration, mode, supported, immediate)):
+        raise ValueError("invalid integer input")
+    if policy not in range(3) or migration not in range(3) or mode not in range(5):
+        raise ValueError("invalid policy, migration or mode")
+    if not 0 <= supported <= 7 or not 0 <= immediate <= 7 or immediate & ~supported:
+        raise ValueError("invalid masks")
+    if not math.isfinite(p) or not 0 <= p < 1 or len(n) != 3 or any(type(v) is not int or v <= 0 for v in n):
+        raise ValueError("invalid loss or segment counts")
+    allowed = [c for c in range(3) if c >= max(policy, migration) and supported & (1 << c)]
+    valid = sum(1 << c for c in allowed)
+    if mode < 3:
+        return valid, [mode] if mode in allowed else []
+    return valid, sorted(allowed, key=lambda c: (
+        n[c] if mode == 4 and p > 0 else 0,
+        not bool(immediate & (1 << c)), -c))
+
+def validate_success(row):
+    server, client = row["server"], row["client"]
+    d = server["decision"]
+    valid, ranked = replay(d)
+    if d["valid"] != valid or d["ranked"] != ranked:
+        raise ValueError("decision replay mismatch")
+    if d["alternative_count"] != 0:
+        raise ValueError("alternative selection requires separate replay")
+    if not ranked or server["selected_config"] != ranked[0] or d["failed"]:
+        raise ValueError("selection mismatch")
+    if server["group_verified"] != 1 or any(
+        obj["group"].lower() != GROUPS[ranked[0]] for obj in (server, client)):
+        raise ValueError("negotiated group mismatch")
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("telemetry")
+    args = parser.parse_args()
+    checked = skipped = errors = 0
+    with open(args.telemetry, encoding="utf-8") as stream:
+        for number, line in enumerate(stream, 1):
+            try:
+                row = json.loads(line)
+                if row.get("failure_class") == "F6":
+                    raise ValueError("recorded F6")
+                if row.get("attempt_status") != "PASS":
+                    skipped += 1
+                    continue
+                validate_success(row)
+                checked += 1
+            except (ValueError, KeyError, TypeError, AttributeError, IndexError) as exc:
+                errors += 1
+                print(f"line {number}: {exc}")
+    print(json.dumps({"checked": checked, "skipped": skipped, "errors": errors}))
+    return int(errors != 0 or checked == 0)
+
+if __name__ == "__main__":
+    raise SystemExit(main())
