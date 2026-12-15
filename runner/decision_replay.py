@@ -58,9 +58,9 @@ def validate_seal(server):
         raise ValueError("sealed rejection mismatch")
     return d
 
-def validate_success(row):
+def validate_success(row, require_seal=False):
     server, client = row["server"], row["client"]
-    if "first_decision_json" in server or "first_decision_sha256" in server:
+    if require_seal or "first_decision_json" in server or "first_decision_sha256" in server:
         sealed = validate_seal(server)
         if sealed["selected_config"] != server["selected_config"]:
             raise ValueError("sealed and final selection mismatch")
@@ -79,6 +79,7 @@ def validate_success(row):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("telemetry")
+    parser.add_argument("--require-seal", action="store_true")
     args = parser.parse_args()
     checked = skipped = errors = 0
     with open(args.telemetry, encoding="utf-8") as stream:
@@ -90,7 +91,7 @@ def main():
                 if row.get("attempt_status") != "PASS":
                     skipped += 1
                     continue
-                validate_success(row)
+                validate_success(row, require_seal=args.require_seal)
                 checked += 1
             except (ValueError, KeyError, TypeError, AttributeError, IndexError) as exc:
                 errors += 1
