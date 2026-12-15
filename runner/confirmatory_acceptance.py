@@ -24,12 +24,23 @@ def validate_deadline(attempt):
         rc = e[role + "_returncode"]
         require(type(rc) is int and endpoint["_process_returncode"] == rc,
                 "process return code")
+        require((endpoint.get("_timeout") is True) == timed_out, "endpoint timeout contradiction")
         if timed_out:
             require(rc != 0 and endpoint.get("_timeout") is True and
                     endpoint["status"] == "FAIL", "timed-out endpoint")
-            require("handshake_duration_ns" not in endpoint, "fabricated timeout duration")
+            require(not any(key in endpoint for key in ("handshake_duration_ns", "cpu_time_ns", "tcp_segs_in", "tcp_segs_out", "bio_read", "bio_written")), "fabricated timeout measurements")
     require(attempt["server"].get("_early_decision_received") is True,
             "missing early decision evidence")
+
+
+def validate_scheduled_decision(attempt, row):
+    sealed = validate_seal(attempt["server"])
+    require(sealed["selected_config"] == row["predicted"], "prediction mismatch")
+    require(sealed["callback_result"] == 1 and not sealed["failed"], "decision rejected")
+    require(sealed["policy"] == 0 and sealed["migration"] == 0, "sealed policy")
+    require(sealed["mode"] == ("B1a","B1b","B1c","B2","B3").index(row["mode"]), "sealed mode")
+    require(sealed["loss_probability"] == row["loss"], "sealed loss")
+    return sealed
 
 
 def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
@@ -68,12 +79,12 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
             require(seed == row["attempt_seed"], "initial seed")
         else:
             require(seed == reserved_retry_seed, "reserved retry seed mismatch")
+        validate_scheduled_decision(attempt, row)
         pending.add(seed)
         if i < len(attempts):
             require(attempt["attempt_status"] == "INVALID" and
                     attempt["failure_class"] == "F7", "invalid retry")
-            # Missing decision evidence is not silently accepted as RA1 complete.
-            validate_seal(attempt["server"])
+            require(bool(attempt["measurement_errors"]), "missing F7 measurement errors")
     final = attempts[-1]
     if rc == 0:
         require(final["attempt_status"] == "PASS" and
@@ -87,11 +98,5 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
             validate_deadline(final)
         if final["failure_class"] == "F3a":
             require(not final["measurement_errors"], "invalid measurements")
-    sealed = validate_seal(final["server"])
-    require(sealed["selected_config"] == row["predicted"], "prediction mismatch")
-    require(sealed["callback_result"] == 1 and not sealed["failed"], "decision rejected")
-    require(sealed["policy"] == 0 and sealed["migration"] == 0, "sealed policy")
-    require(sealed["mode"] == ("B1a","B1b","B1c","B2","B3").index(row["mode"]), "sealed mode")
-    require(sealed["loss_probability"] == row["loss"], "sealed loss")
     used_seeds.update(pending)
     return final["attempt_status"]
