@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "experiment": "E1-primary",
-  "status": "project_level_approval_pending_final_readiness",
-  "approval_basis": "User conversational approval to proceed with proposed methodology",
+  "status": "recommended_methodology_pending_approval_and_readiness",
+  "approval_basis": "Assistant recommendation; user clarified that prior instruction requested best decisions, not explicit methodology approval",
   "supervisor_approval": "not_verified",
   "execution_authorized": false,
   "design": {
