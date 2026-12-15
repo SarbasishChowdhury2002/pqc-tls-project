@@ -5,7 +5,7 @@ from pathlib import Path
 from campaign_executor import strict_json
 import experiment_controller as controller
 
-def make_provider(args, directory, binding):
+def make_provider(args, directory, binding, *, primary_guard=None):
     args = copy.deepcopy(args)
     binding = copy.deepcopy(binding)
     directory = Path(directory).resolve()
@@ -42,7 +42,8 @@ def make_provider(args, directory, binding):
         a.output = str(directory / f'trial-{row["trial_id"]:08d}.jsonl')
         if Path(a.output).exists():
             raise FileExistsError(a.output)
-        rc = controller.cmd_run(a)
+        rc = (controller.cmd_run(a) if primary_guard is None else
+              controller.cmd_run(a, primary_guard=primary_guard))
         records = [strict_json(line) for line in Path(a.output).read_bytes().splitlines()]
         return rc, records
     return provider
