@@ -66,6 +66,14 @@ struct pqc_tls_connection_state {
 
     pqc_mask_t supported_second;
     int second_client_hello_seen;
+
+    /* First callback audit metadata, separate from later HRR state. */
+    pqc_mask_t immediate_raw_first;
+    int first_parse_status;
+    int first_callback_result;
+    int first_decision_sealed;
+    unsigned char first_decision_sha256[32];
+    char *first_decision_json;
 };
 
 /* Borrowed pointer; valid until the SSL object is freed. */
