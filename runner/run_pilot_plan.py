@@ -46,7 +46,7 @@ def main():
         for line in Path(args.output).read_text().splitlines():
             record = json.loads(line)
             if record.get("attempt_status") == "PASS":
-                validate_success(record)
+                validate_success(record, require_seal=True)
     return 0
 
 if __name__ == "__main__":
