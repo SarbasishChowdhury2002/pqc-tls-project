@@ -177,6 +177,8 @@ static int pqc_seal_first(struct pqc_tls_connection_state *s, int result)
         return SSL_CLIENT_HELLO_ERROR;
     }
     s->first_decision_sealed = 1;
+    if (s->config_snapshot_valid && s->config_snapshot.decision_observer != NULL)
+        s->config_snapshot.decision_observer(s);
     return result;
 }
 
