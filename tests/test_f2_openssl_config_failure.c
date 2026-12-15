@@ -189,15 +189,15 @@ static int run_case(
             pqc_tls_adapter_verify_negotiated(server_ssl, NULL))
             goto cleanup;
 
-        printf("FAULT_INJECTION=true\\n");
-        printf("F2_INJECTED_API=SSL_set1_groups_list\\n");
-        printf("F2_INJECTED_CALLS=%d\\n", f2_inject_calls);
-        printf("F2_SELECTED_CONFIG=C1\\n");
-        printf("F2_STATE_FAILED=%d\\n", state->failed);
-        printf("F2_FAILURE_ALERT=%d\\n", state->failure_alert);
-        printf("F2_EXPECTED_ALERT=%d\\n", SSL_AD_INTERNAL_ERROR);
-        printf("F2_NEGOTIATED_VERIFIER_REJECTED=1\\n");
-        printf("F2_RESULT=PASS\\n");
+        printf("FAULT_INJECTION=true\n");
+        printf("F2_INJECTED_API=SSL_set1_groups_list\n");
+        printf("F2_INJECTED_CALLS=%d\n", f2_inject_calls);
+        printf("F2_SELECTED_CONFIG=C1\n");
+        printf("F2_STATE_FAILED=%d\n", state->failed);
+        printf("F2_FAILURE_ALERT=%d\n", state->failure_alert);
+        printf("F2_EXPECTED_ALERT=%d\n", SSL_AD_INTERNAL_ERROR);
+        printf("F2_NEGOTIATED_VERIFIER_REJECTED=1\n");
+        printf("F2_RESULT=PASS\n");
     if (!state->first_decision_sealed || state->first_decision_json == NULL)
         goto cleanup;
     printf("RA1_F2 ");
