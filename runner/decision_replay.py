@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import hashlib
 
 GROUPS = ("x25519", "x25519mlkem768", "mlkem768")
 
@@ -25,8 +26,44 @@ def replay(d):
         n[c] if mode == 4 and p > 0 else 0,
         not bool(immediate & (1 << c)), -c))
 
+def validate_seal(server):
+    raw = server["first_decision_json"]
+    if hashlib.sha256(raw.encode("utf-8")).hexdigest() != server["first_decision_sha256"]:
+        raise ValueError("first decision digest mismatch")
+    d = json.loads(raw)
+    if d["parse_status"] != 0:
+        raise ValueError("parse failure requires separate replay")
+    metadata = d["client_hello"]
+    mapping = {0x001d: 1, 0x11ec: 2, 0x0201: 4}
+    supported = immediate = 0
+    for group in metadata["supported_ids"]:
+        supported |= mapping.get(group, 0)
+    for group, length in metadata["key_shares"]:
+        if not 0 < length <= 65535:
+            raise ValueError("invalid share length")
+        immediate |= mapping.get(group, 0)
+    immediate &= supported
+    if supported != d["supported"] or immediate != d["immediate_raw"]:
+        raise ValueError("raw ClientHello mask mismatch")
+    valid, ranked = replay(dict(d, immediate=immediate))
+    if d["valid"] != valid or d["immediate"] != (immediate & valid):
+        raise ValueError("sealed authorization mismatch")
+    if d["ranked_count"] != len(ranked) or d["ranked_slots"][:len(ranked)] != ranked:
+        raise ValueError("sealed ranking mismatch")
+    if d["alternative_count"]:
+        raise ValueError("alternative selection requires separate replay")
+    if ranked and (d["selected_config"] != ranked[0] or d["callback_result"] != 1 or d["failed"]):
+        raise ValueError("sealed selection mismatch")
+    if not ranked and (d["callback_result"] != 0 or not d["failed"]):
+        raise ValueError("sealed rejection mismatch")
+    return d
+
 def validate_success(row):
     server, client = row["server"], row["client"]
+    if "first_decision_json" in server or "first_decision_sha256" in server:
+        sealed = validate_seal(server)
+        if sealed["selected_config"] != server["selected_config"]:
+            raise ValueError("sealed and final selection mismatch")
     d = server["decision"]
     valid, ranked = replay(d)
     if d["valid"] != valid or d["ranked"] != ranked:
