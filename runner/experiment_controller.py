@@ -590,6 +590,16 @@ def cmd_run(args) -> int:
     # Confirmatory execution remains locked until protocol freeze and RA-1 exist.
     if args.dataset_class.startswith("confirmatory_"):
         raise ValueError("confirmatory execution locked: readiness gates incomplete")
+    reserved_retry = getattr(args, "reserved_retry_seed", None)
+    if reserved_retry is not None:
+        context = getattr(args, "trial_context", None)
+        if (args.trials != 1 or not context or
+                type(reserved_retry) is not int or
+                not 0 <= reserved_retry < 2**63 or
+                type(context["attempt_seed"]) is not int or
+                not 0 <= context["attempt_seed"] < 2**63 or
+                reserved_retry == context["attempt_seed"]):
+            raise ValueError("invalid single-trial retry reservation")
     output = Path(args.output)
     rng = random.Random(args.schedule_seed)
     run_id = str(uuid.uuid4())
@@ -604,6 +614,7 @@ def cmd_run(args) -> int:
         "openssl_build": args.openssl_build,
         "dataset_class": args.dataset_class,
         "test_fault": args.test_fault,
+        "reserved_retry_seed": reserved_retry,
         "tc_binary": str(Path(args.tc_binary).resolve()),
         "tc_binary_sha256": sha256_file(Path(args.tc_binary)),
         "seed_semantics": "attempt_seed_SHA256_derived_directional_netem_PRNG_seeds; replay_conditional_on_identical_packet_order",
@@ -650,7 +661,8 @@ def cmd_run(args) -> int:
         summary = run_with_f7_retry(
             trial_id, initial_seed, runner, output,
             max_attempts=2, test_fault=args.test_fault, dataset_class=args.dataset_class,
-            is_warmup=bool(context and context["is_warmup"]), trial_context=context
+            is_warmup=bool(context and context["is_warmup"]), trial_context=context,
+            reserved_retry_seed=reserved_retry
         )
         summaries.append(summary)
         print(json.dumps(summary, sort_keys=True), flush=True)
