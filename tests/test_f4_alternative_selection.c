@@ -215,6 +215,12 @@ static int run_case(
             goto cleanup;
     }
 
+    if (!state->first_decision_sealed || state->first_decision_json == NULL)
+        goto cleanup;
+    printf("RA1_F4 ");
+    for (unsigned int j = 0; j < 32; ++j)
+        printf("%02x", (unsigned)state->first_decision_sha256[j]);
+    printf(" %s\n", state->first_decision_json);
     pass = 1;
     printf("F4_CASE_RESULT=PASS\n");
 
