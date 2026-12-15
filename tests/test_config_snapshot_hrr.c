@@ -11,6 +11,7 @@
 #include <unistd.h>
 
 #include <openssl/err.h>
+#include <openssl/evp.h>
 #include <openssl/ssl.h>
 
 #include "tls_adapter.h"
@@ -422,8 +423,54 @@ static void *client_worker(void *arg)
     return NULL;
 }
 
+struct seal_observation {
+    char *json;
+    unsigned char digest[32];
+    unsigned int observations;
+};
+
+static void observe_hrr_seal(int write_p, int version, int content_type,
+                            const void *buf, size_t len, SSL *ssl, void *arg)
+{
+    static const unsigned char hrr_random[32] = {
+        0xcf,0x21,0xad,0x74,0xe5,0x9a,0x61,0x11,
+        0xbe,0x1d,0x8c,0x02,0x1e,0x65,0xb8,0x91,
+        0xc2,0xa2,0x11,0x16,0x7a,0xbb,0x8c,0x5e,
+        0x07,0x9e,0x09,0xe2,0xc8,0xa8,0x33,0x9c
+    };
+    struct seal_observation *o = arg;
+    const unsigned char *p = buf;
+    const struct pqc_tls_connection_state *state;
+    (void)version;
+    if (!write_p || content_type != SSL3_RT_HANDSHAKE || len < 38 ||
+        p[0] != SSL3_MT_SERVER_HELLO || memcmp(p + 6, hrr_random, 32))
+        return;
+    o->observations++;
+    state = pqc_tls_adapter_get_state(ssl);
+    if (o->observations != 1 || !state || state->callback_count != 1 ||
+        !state->first_decision_sealed || !state->first_decision_json)
+        return;
+    o->json = strdup(state->first_decision_json);
+    memcpy(o->digest, state->first_decision_sha256, 32);
+}
+
+static int verify_hrr_seal(const struct seal_observation *o,
+                           const struct pqc_tls_connection_state *state)
+{
+    unsigned char digest[32];
+    unsigned int n = 0;
+    return o->observations == 1 && o->json && state &&
+        state->first_decision_sealed && state->first_decision_json &&
+        state->first_callback_result == SSL_CLIENT_HELLO_SUCCESS &&
+        strcmp(o->json, state->first_decision_json) == 0 &&
+        memcmp(o->digest, state->first_decision_sha256, 32) == 0 &&
+        EVP_Digest(o->json, strlen(o->json), digest, &n, EVP_sha256(), NULL) == 1 &&
+        n == 32 && memcmp(digest, o->digest, 32) == 0;
+}
+
 int main(void)
 {
+    struct seal_observation seal = {0};
     SSL_CTX *server_ctx = NULL;
     SSL_CTX *client_ctx = NULL;
     SSL *server_ssl = NULL;
@@ -536,6 +583,8 @@ int main(void)
 
     SSL_set_connect_state(client_ssl);
     SSL_set_accept_state(server_ssl);
+    SSL_set_msg_callback(server_ssl, observe_hrr_seal);
+    SSL_set_msg_callback_arg(server_ssl, &seal);
 
     if (pthread_create(&relay_thread, NULL, relay_worker, &relay) != 0)
         goto cleanup;
@@ -572,7 +621,8 @@ int main(void)
      * Both endpoints must reject the modified CH2. The original C3
      * selection must remain recorded, and CH2 must no longer support C3.
      */
-    if (state != NULL &&
+    printf("HRR_SEAL_IMMUTABILITY=%s\n", verify_hrr_seal(&seal, state) ? "PASS" : "FAIL");
+    if (verify_hrr_seal(&seal, state) && state != NULL &&
         server_result != 1 &&
         task.result != 1 &&
         state->callback_count == 2 &&
@@ -782,5 +832,6 @@ cleanup:
     if (server_pair[1] >= 0)
         close(server_pair[1]);
 
+    free(seal.json);
     return success ? 0 : 1;
 }
