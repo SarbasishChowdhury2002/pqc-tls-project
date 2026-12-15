@@ -198,6 +198,12 @@ static int run_case(
         printf("F2_EXPECTED_ALERT=%d\\n", SSL_AD_INTERNAL_ERROR);
         printf("F2_NEGOTIATED_VERIFIER_REJECTED=1\\n");
         printf("F2_RESULT=PASS\\n");
+    if (!state->first_decision_sealed || state->first_decision_json == NULL)
+        goto cleanup;
+    printf("RA1_F2 ");
+    for (unsigned int j = 0; j < 32; ++j)
+        printf("%02x", (unsigned)state->first_decision_sha256[j]);
+    printf(" %s\n", state->first_decision_json);
         success = 1;
         goto cleanup;
     }
