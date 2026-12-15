@@ -194,6 +194,7 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
                 final["failure_class"] in ("F3a", "F3b"), "unexpected failure")
         if final["failure_class"] == "F3b":
             validate_deadline(final)
+            require(final["execution"]["process_timeout_seconds"] == 15, "primary deadline budget mismatch")
         if final["failure_class"] == "F3a":
             require(not final["measurement_errors"], "invalid measurements")
     used_seeds.update(pending)
