@@ -16,10 +16,12 @@ def replay(d):
         raise ValueError("invalid policy, migration or mode")
     if not 0 <= supported <= 7 or not 0 <= immediate <= 7 or immediate & ~supported:
         raise ValueError("invalid masks")
-    if not math.isfinite(p) or not 0 <= p < 1 or len(n) != 3 or any(type(v) is not int or v <= 0 for v in n):
+    if not math.isfinite(p) or not 0 <= p < 1 or len(n) != 3 or any(type(v) is not int or v < 0 for v in n):
         raise ValueError("invalid loss or segment counts")
     allowed = [c for c in range(3) if c >= max(policy, migration) and supported & (1 << c)]
     valid = sum(1 << c for c in allowed)
+    if mode == 4 and p > 0 and any(n[c] <= 0 for c in allowed):
+        raise ValueError("missing segment counts for admissible B3 candidates")
     if mode < 3:
         return valid, [mode] if mode in allowed else []
     return valid, sorted(allowed, key=lambda c: (
