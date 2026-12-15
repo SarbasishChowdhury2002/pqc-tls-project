@@ -151,6 +151,19 @@ static int pqc_seal_first(struct pqc_tls_connection_state *s, int result)
         s->ranked_count, s->ranked_candidates[0], s->ranked_candidates[1],
         s->ranked_candidates[2], s->selected_config, s->first_parse_status,
         result, s->failed, s->failure_alert, s->alternative_count);
+    if (len >= 0) {
+        unsigned int unavailable = 0;
+#ifdef PQC_ENABLE_TEST_FAULT_INJECTION
+        unavailable = (unsigned)s->config_snapshot.test_unavailable_mask;
+#endif
+        len = fprintf(stream,
+            "\"test_unavailable_mask\":%u,\"alternative_exhausted\":%d,"
+            "\"alternative_events\":[", unavailable, s->alternative_exhausted);
+        for (unsigned int i = 0; len >= 0 && i < s->alternative_count; ++i)
+            len = fprintf(stream, "%s[%d,%d,%d]", i ? "," : "",
+                s->alternative_from[i], s->alternative_to[i], s->alternative_cause[i]);
+        if (len >= 0) len = fprintf(stream, "],");
+    }
     if (len < 0 || fprintf(stream, "\"client_hello\":%s}",
             s->first_metadata_json != NULL ? s->first_metadata_json : "null") < 0) {
         fclose(stream); free(buf); return SSL_CLIENT_HELLO_ERROR;
