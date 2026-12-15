@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "experiment": "E1-primary",
+  "status": "project_level_approval_pending_final_readiness",
+  "approval_basis": "User conversational approval to proceed with proposed methodology",
+  "supervisor_approval": "not_verified",
+  "execution_authorized": false,
+  "design": {
+    "policy": "P0",
+    "migration": "M0",
+    "modes": [
+      "B1a",
+      "B1b",
+      "B1c",
+      "B2",
+      "B3"
+    ],
+    "rtt_ms": [
+      20,
+      100
+    ],
+    "loss": [
+      0,
+      0.01,
+      0.05
+    ],
+    "repetitions": 900,
+    "warmups": 2,
+    "measured": 27000,
+    "scheduled": 27060,
+    "deadline_seconds": 15,
+    "max_attempts": 2,
+    "retry_only": "F7"
+  },
+  "analysis": {
+    "framework": "estimation-focused",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 2026121513,
+    "confidence_intervals": "pointwise 95%",
+    "pilot_pooling": false,
+    "outlier_removal": false,
+    "retain_negative_and_null": true
+  },
+  "deviation": {
+    "original_requirement": "pilot-based latency power and operational effect-size planning",
+    "replacement": "completion-rate precision planning conditional on assumed completion probability >= 0.90",
+    "latency_power_established": false,
+    "reason": "Small pilot empirical support and unstable median resampling do not establish reliable latency power",
+    "wilson_target_halfwidth": 0.02
+  },
+  "remaining_gates": [
+    "complete RA1 and failure-path acceptance",
+    "positive control classification",
+    "final source and environment binding",
+    "independent schedule and retry freeze",
+    "explicit production authorization"
+  ]
+}
