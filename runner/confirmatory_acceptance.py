@@ -1,5 +1,7 @@
 """Offline acceptance of primary trial records. Does not authorize execution."""
 import math
+import hashlib
+import re
 from decision_replay import validate_success, validate_seal
 
 def require(ok, message):
@@ -43,6 +45,49 @@ def validate_scheduled_decision(attempt, row):
     return sealed
 
 
+
+def validate_network(attempt, row):
+    """Reconstruct recorded netem settings and counters independently."""
+    e = attempt["execution"]
+    require(type(e["seed"]) is int and e["seed"] == attempt["seed"] and
+            type(e["attempt"]) is int and e["attempt"] == attempt["attempt"],
+            "network execution identity")
+    seeds = []
+    for direction in ("client", "server"):
+        payload = b"pqc-tls-netem-v1\0" + str(attempt["seed"]).encode() + b"\0" + (direction + "-egress").encode()
+        seeds.append(int.from_bytes(hashlib.sha256(payload).digest()[:8], "big") or 1)
+    if seeds[0] == seeds[1]:
+        seeds[1] = (seeds[1] + 1) % (2**64) or 1
+    for role, seed in zip(("client", "server"), seeds):
+        prefix = "netem_" + role
+        key = prefix + "_seed"
+        require(type(e[key]) is int and e[key] == seed and
+                type(attempt[key]) is int and attempt[key] == seed, "directional seed")
+        key = prefix + "_qdisc_readback"
+        line = e[key]
+        require(line == attempt[key], "qdisc copy mismatch")
+        match = re.fullmatch(r"qdisc netem [0-9a-f]+: root(?: refcnt \d+)? limit 1000 delay ([\d.]+)ms(?: loss (?:random )?([\d.]+)%)? seed (\d+)", line)
+        require(match is not None, "unexpected qdisc configuration")
+        delay, loss, actual_seed = match.groups()
+        require(float(delay) == row["rtt_ms"] / 2 and
+                math.isclose(float(loss or 0), row["loss"] * 100, abs_tol=0.0001) and
+                int(actual_seed) == seed, "qdisc configuration mismatch")
+        key = prefix + "_stats"
+        require(key + "_error" not in e and key + "_parse_error" not in e,
+                "network counter collection error")
+        raw = e[key + "_raw"]
+        sent = re.findall(r"\bSent\s+(\d+)\s+bytes\s+(\d+)\s+pkt\b", raw)
+        drops = re.findall(r"\bdropped\s+(\d+)\b", raw)
+        limits = re.findall(r"\boverlimits\s+(\d+)\b", raw)
+        require(len(sent) == len(drops) == len(limits) == 1, "ambiguous raw counters")
+        expected = dict(sent_bytes=int(sent[0][0]), sent_packets=int(sent[0][1]),
+                        dropped_packets=int(drops[0]), overlimits=int(limits[0]))
+        require(e[key] == expected and all(type(v) is int for v in e[key].values()),
+                "raw counter mismatch")
+        require(row["loss"] != 0 or expected["dropped_packets"] == 0, "zero loss drops")
+    return tuple(seeds)
+
+
 def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
     require(rc in (0, 1), "critical controller return code")
     require(len(records) in (2, 3), "unexpected record count")
@@ -80,6 +125,7 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
         else:
             require(seed == reserved_retry_seed, "reserved retry seed mismatch")
         validate_scheduled_decision(attempt, row)
+        validate_network(attempt, row)
         pending.add(seed)
         if i < len(attempts):
             require(attempt["attempt_status"] == "INVALID" and
