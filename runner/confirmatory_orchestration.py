@@ -1,6 +1,7 @@
 """Campaign orchestration core; no live controller binding or execution CLI."""
 from confirmatory_acceptance import accept_trial
 from confirmatory_schedule import build_draft
+from retry_seed_plan import reserve_retries
 import hashlib
 import json
 
@@ -28,4 +29,40 @@ def simulate_campaign(plan, pilot_raw, fixture_provider):
             counts["warmups"] += 1
         else:
             counts[status] += 1
+    return counts
+
+def audit_reservations(plan_raw, pilot_raw, reservation_raw):
+    """Reconstruct every reservation before any provider is called."""
+    plan = json.loads(plan_raw)
+    audit_draft(plan, pilot_raw)
+    historical = [r["attempt_seed"] for r in json.loads(pilot_raw)["trials"]]
+    retries = reserve_retries(plan["trials"], historical)
+    expected = {
+        "schema_version": 1,
+        "protocol_status": "draft",
+        "execution_authorized": False,
+        "schedule_sha256": hashlib.sha256(plan_raw).hexdigest(),
+        "historical_pilot_seeds": len(historical),
+        "initial_seed_count": len(plan["trials"]),
+        "retry_seed_count": len(retries),
+        "retry_seeds": {str(k): v for k, v in retries.items()},
+    }
+    actual = json.loads(reservation_raw)
+    if actual != expected:
+        raise ValueError("reservation reconstruction mismatch")
+    return plan, retries
+
+
+def simulate_reserved_campaign(plan_raw, pilot_raw, reservation_raw, fixture_provider):
+    """Offline provider receives a row and its exact reserved retry seed."""
+    plan, retries = audit_reservations(plan_raw, pilot_raw, reservation_raw)
+    used = {r["attempt_seed"] for r in json.loads(pilot_raw)["trials"]}
+    counts = {"PASS": 0, "FAIL": 0, "warmups": 0}
+    for row in plan["trials"]:
+        retry = retries[row["trial_id"]]
+        rc, records = fixture_provider(dict(row), retry)
+        if len(records) == 3 and records[2]["seed"] != retry:
+            raise ValueError("reserved retry seed mismatch")
+        status = accept_trial(records, row, rc, used)
+        counts["warmups" if row["is_warmup"] else status] += 1
     return counts
