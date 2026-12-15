@@ -562,7 +562,7 @@ def real_attempt(args, port: int, attempt_no: int, seed: int) -> tuple[dict, dic
             _kill_and_collect(server)
 
 
-def cmd_run(args) -> int:
+def cmd_run(args, *, primary_guard=None) -> int:
     client_cpu = getattr(args, "client_cpu", None)
     server_cpu = getattr(args, "server_cpu", None)
     if (client_cpu is None) != (server_cpu is None):
@@ -589,7 +589,9 @@ def cmd_run(args) -> int:
             raise ValueError("--test-fault requires exactly one trial")
     # Confirmatory execution remains locked until protocol freeze and RA-1 exist.
     if args.dataset_class.startswith("confirmatory_"):
-        raise ValueError("confirmatory execution locked: readiness gates incomplete")
+        if args.dataset_class != "confirmatory_primary" or primary_guard is None:
+            raise ValueError("confirmatory execution locked: readiness gates incomplete")
+        primary_guard(args)
     reserved_retry = getattr(args, "reserved_retry_seed", None)
     if reserved_retry is not None:
         context = getattr(args, "trial_context", None)
