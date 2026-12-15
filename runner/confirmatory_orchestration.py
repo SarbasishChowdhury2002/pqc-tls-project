@@ -63,6 +63,6 @@ def simulate_reserved_campaign(plan_raw, pilot_raw, reservation_raw, fixture_pro
         rc, records = fixture_provider(dict(row), retry)
         if len(records) == 3 and records[2]["seed"] != retry:
             raise ValueError("reserved retry seed mismatch")
-        status = accept_trial(records, row, rc, used)
+        status = accept_trial(records, row, rc, used, reserved_retry_seed=retry)
         counts["warmups" if row["is_warmup"] else status] += 1
     return counts
