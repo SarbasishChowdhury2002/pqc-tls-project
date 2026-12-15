@@ -90,6 +90,7 @@ static void pqc_connection_state_free(
 
     struct pqc_tls_connection_state *state = ptr;
     if (state != NULL) {
+        free(state->first_metadata_json);
         free(state->first_decision_json);
         free(state);
     }
@@ -125,19 +126,23 @@ pqc_tls_adapter_get_state(const SSL *ssl)
 /* Seal the first decision only; subsequent callbacks cannot overwrite it. */
 static int pqc_seal_first(struct pqc_tls_connection_state *s, int result)
 {
-    char buf[1024];
+    char *buf = NULL;
+    size_t capacity = 0;
+    FILE *stream;
     unsigned int digest_len = 0;
     int len;
     if (s->first_decision_sealed || s->callback_count != 1)
         return result;
     s->first_callback_result = result;
-    len = snprintf(buf, sizeof(buf),
+    stream = open_memstream(&buf, &capacity);
+    if (stream == NULL) return SSL_CLIENT_HELLO_ERROR;
+    len = fprintf(stream,
         "{\"policy\":%d,\"migration\":%d,\"mode\":%d,"
         "\"loss_probability\":%.17g,\"n_segments\":[%u,%u,%u],"
         "\"supported\":%u,\"immediate_raw\":%u,\"immediate\":%u,\"valid\":%u,"
         "\"ranked_count\":%u,\"ranked_slots\":[%d,%d,%d],"
         "\"selected_config\":%d,\"parse_status\":%d,\"callback_result\":%d,"
-        "\"failed\":%d,\"failure_alert\":%d,\"alternative_count\":%u}",
+        "\"failed\":%d,\"failure_alert\":%d,\"alternative_count\":%u,",
         (int)s->config_snapshot.policy, (int)s->config_snapshot.migration,
         (int)s->config_snapshot.mode, s->config_snapshot.loss_probability,
         s->n_segments_snapshot[0], s->n_segments_snapshot[1], s->n_segments_snapshot[2],
@@ -146,10 +151,13 @@ static int pqc_seal_first(struct pqc_tls_connection_state *s, int result)
         s->ranked_count, s->ranked_candidates[0], s->ranked_candidates[1],
         s->ranked_candidates[2], s->selected_config, s->first_parse_status,
         result, s->failed, s->failure_alert, s->alternative_count);
-    if (len < 0 || (size_t)len >= sizeof(buf)) return SSL_CLIENT_HELLO_ERROR;
-    s->first_decision_json = strdup(buf);
-    if (s->first_decision_json == NULL) return SSL_CLIENT_HELLO_ERROR;
-    if (EVP_Digest(buf, (size_t)len, s->first_decision_sha256, &digest_len,
+    if (len < 0 || fprintf(stream, "\"client_hello\":%s}",
+            s->first_metadata_json != NULL ? s->first_metadata_json : "null") < 0) {
+        fclose(stream); free(buf); return SSL_CLIENT_HELLO_ERROR;
+    }
+    if (fclose(stream) != 0) { free(buf); return SSL_CLIENT_HELLO_ERROR; }
+    s->first_decision_json = buf;
+    if (EVP_Digest(buf, capacity, s->first_decision_sha256, &digest_len,
                    EVP_sha256(), NULL) != 1 || digest_len != 32) {
         free(s->first_decision_json);
         s->first_decision_json = NULL;
@@ -227,6 +235,29 @@ static int pqc_parse_client_hello(
     );
 
     return *parse_status == PQC_PARSE_OK;
+}
+
+static int pqc_record_metadata(struct pqc_tls_connection_state *state,
+    const struct pqc_group_list *groups, const struct pqc_key_share_list *shares)
+{
+    char *buf = NULL;
+    size_t size = 0, i;
+    FILE *f = open_memstream(&buf, &size);
+    int ok;
+    if (f == NULL) return 0;
+    ok = fprintf(f, "{\"supported_ids\":[") >= 0;
+    for (i = 0; ok && i < groups->count; ++i)
+        ok = fprintf(f, "%s%u", i ? "," : "", (unsigned)groups->ids[i]) >= 0;
+    if (ok) ok = fprintf(f, "],\"key_shares\":[") >= 0;
+    for (i = 0; ok && i < shares->count; ++i)
+        ok = fprintf(f, "%s[%u,%u]", i ? "," : "",
+            (unsigned)shares->entries[i].group_id,
+            (unsigned)shares->entries[i].key_exchange_len) >= 0;
+    if (ok) ok = fprintf(f, "]}") >= 0;
+    if (fclose(f) != 0) ok = 0;
+    if (!ok) { free(buf); return 0; }
+    state->first_metadata_json = buf;
+    return 1;
 }
 
 static int pqc_client_hello_callback(
@@ -350,6 +381,13 @@ static int pqc_client_hello_callback(
         pqc_key_share_list_free(&key_shares);
 
         return pqc_fail(state, alert, alert_value);
+    }
+
+    if (state->callback_count == 1 &&
+        !pqc_record_metadata(state, &supported_groups, &key_shares)) {
+        pqc_group_list_free(&supported_groups);
+        pqc_key_share_list_free(&key_shares);
+        return pqc_fail(state, alert, SSL_AD_INTERNAL_ERROR);
     }
 
     pqc_derive_config_masks(
