@@ -520,6 +520,19 @@ def real_attempt(args, port: int, attempt_no: int, seed: int) -> tuple[dict, dic
 
 
 def cmd_run(args) -> int:
+    client_cpu = getattr(args, "client_cpu", None)
+    server_cpu = getattr(args, "server_cpu", None)
+    if (client_cpu is None) != (server_cpu is None):
+        raise ValueError("specify both endpoint CPUs or neither")
+    if client_cpu is not None:
+        allowed = os.sched_getaffinity(0)
+        if client_cpu == server_cpu or not {client_cpu, server_cpu} <= allowed:
+            raise ValueError("endpoint CPUs must be distinct and available")
+        siblings = Path(f"/sys/devices/system/cpu/cpu{client_cpu}/topology/thread_siblings_list").read_text().strip()
+        for item in siblings.split(","):
+            bounds = item.split("-")
+            if int(bounds[0]) <= server_cpu <= int(bounds[-1]):
+                raise ValueError("endpoint CPUs must not share a physical core")
     if args.trials < 1 or args.trials > 100000:
         raise ValueError("trials must be 1..100000")
     if not 0 <= args.loss < 1:
@@ -538,6 +551,7 @@ def cmd_run(args) -> int:
     rng = random.Random(args.schedule_seed)
     run_id = str(uuid.uuid4())
     env = {
+        "client_cpu": client_cpu, "server_cpu": server_cpu,
         "run_id": run_id, "binary_sha256": sha256_file(Path(args.binary)),
         "cert_sha256": sha256_file(Path(args.cert)), "ca_sha256": sha256_file(Path(args.ca)),
         "policy": args.policy, "migration": args.migration, "mode": args.mode,
