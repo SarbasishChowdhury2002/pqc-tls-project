@@ -86,6 +86,31 @@ static void tcp_metrics(int fd, int *valid, unsigned int *in, unsigned int *out)
     }
 }
 
+static void emit_seal_fields(const struct pqc_tls_connection_state *state)
+{
+    if (state && state->first_decision_sealed && state->first_decision_json) {
+        const unsigned char *p = (const unsigned char *)state->first_decision_json;
+        printf(",\"first_decision_json\":\"");
+        for (; *p; ++p) {
+            if (*p == '"' || *p == '\\') putchar('\\');
+            if (*p < 32) printf("\\u%04x", (unsigned)*p);
+            else putchar(*p);
+        }
+        printf("\",\"first_decision_sha256\":\"");
+        for (unsigned i = 0; i < 32; ++i)
+            printf("%02x", (unsigned)state->first_decision_sha256[i]);
+        putchar('"');
+    }
+}
+
+static void emit_first_decision(const struct pqc_tls_connection_state *state)
+{
+    printf("{\"role\":\"server\",\"record_type\":\"first_decision\"");
+    emit_seal_fields(state);
+    puts("}");
+    fflush(stdout);
+}
+
 static void emit_result(
     const char *role, int ok, int ssl_result, long verify_result,
     const char *group, int selected, int callbacks, int hrr, int group_verified,
@@ -121,19 +146,7 @@ static void emit_result(
         printf("],\"alternative_count\":%u,\"failed\":%d,\"failure_alert\":%d}",
                state->alternative_count, state->failed, state->failure_alert);
     }
-    if (state && state->first_decision_sealed && state->first_decision_json) {
-        const unsigned char *p = (const unsigned char *)state->first_decision_json;
-        printf(",\"first_decision_json\":\"");
-        for (; *p; ++p) {
-            if (*p == '"' || *p == '\\') putchar('\\');
-            if (*p < 32) printf("\\u%04x", (unsigned)*p);
-            else putchar(*p);
-        }
-        printf("\",\"first_decision_sha256\":\"");
-        for (unsigned i = 0; i < 32; ++i)
-            printf("%02x", (unsigned)state->first_decision_sha256[i]);
-        putchar('"');
-    }
+    emit_seal_fields(state);
     puts("}");
     fflush(stdout);
 }
@@ -175,6 +188,7 @@ static int run_server(int argc, char **argv)
     ac.mode = (enum pqc_mode)mode;
     ac.loss_probability = loss;
     ac.n_segments = n;
+    ac.decision_observer = emit_first_decision;
 
     if (!pqc_tls_adapter_init()) return 2;
     ctx = SSL_CTX_new(TLS_server_method());
