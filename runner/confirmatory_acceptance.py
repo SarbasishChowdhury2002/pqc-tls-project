@@ -42,6 +42,15 @@ def validate_scheduled_decision(attempt, row):
     require(sealed["policy"] == 0 and sealed["migration"] == 0, "sealed policy")
     require(sealed["mode"] == ("B1a","B1b","B1c","B2","B3").index(row["mode"]), "sealed mode")
     require(sealed["loss_probability"] == row["loss"], "sealed loss")
+    require(sealed["n_segments"] == [4, 5, 5], "sealed segment counts")
+    for field in ("supported", "immediate_raw", "immediate", "valid"):
+        require(type(sealed[field]) is int and sealed[field] == 7,
+                "sealed primary mask: " + field)
+    for field in ("test_unavailable_mask", "alternative_count",
+                  "alternative_exhausted", "failure_alert"):
+        require(type(sealed[field]) is int and sealed[field] == 0,
+                "sealed primary field: " + field)
+    require(sealed["alternative_events"] == [], "sealed alternative events")
     return sealed
 
 
