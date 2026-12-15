@@ -94,12 +94,20 @@ def run_with_f7_retry(
     dataset_class: str = "compliance",
     is_warmup: bool = False,
     trial_context: dict | None = None,
+    reserved_retry_seed: int | None = None,
 ) -> dict:
     """Run attempt(s), append every attempt, retry F7 with a fresh seed."""
+    if reserved_retry_seed is not None:
+        if (type(reserved_retry_seed) is not int or
+                not 0 <= reserved_retry_seed < 2**63 or
+                reserved_retry_seed == initial_seed or max_attempts != 2):
+            raise ValueError("invalid reserved retry seed")
     rng = random.Random(initial_seed)
     seeds = set()
     for attempt_no in range(1, max_attempts + 1):
-        seed = initial_seed if attempt_no == 1 else rng.getrandbits(63)
+        seed = (initial_seed if attempt_no == 1 else
+                reserved_retry_seed if reserved_retry_seed is not None else
+                rng.getrandbits(63))
         while seed in seeds:
             seed = rng.getrandbits(63)
         seeds.add(seed)
