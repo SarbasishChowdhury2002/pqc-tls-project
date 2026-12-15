@@ -16,6 +16,24 @@
 
 #define DEADLINE_MS 200
 
+static unsigned int observer_calls;
+static int observer_valid;
+static unsigned char observed_digest[32];
+
+static void observe(const struct pqc_tls_connection_state *state)
+{
+    unsigned int len = 0;
+    observer_calls++;
+    if (!state->first_decision_sealed || !state->first_decision_json ||
+        state->callback_count != 1)
+        return;
+    if (EVP_Digest(state->first_decision_json,
+                   strlen(state->first_decision_json), observed_digest,
+                   &len, EVP_sha256(), NULL) != 1 || len != 32)
+        return;
+    observer_valid = memcmp(observed_digest, state->first_decision_sha256, 32) == 0;
+}
+
 static long elapsed_ms(struct timespec start, struct timespec end)
 {
     return (end.tv_sec - start.tv_sec) * 1000L +
@@ -53,7 +71,8 @@ int main(void)
         .migration = PQC_M0,
         .mode = PQC_B1A,
         .loss_probability = 0.0,
-        .n_segments = NULL
+        .n_segments = NULL,
+        .decision_observer = observe
     };
 
     const struct pqc_tls_connection_state *state = NULL;
@@ -188,6 +207,11 @@ int main(void)
         ssl_error != SSL_ERROR_WANT_WRITE)
         goto cleanup;
 
+    if (observer_calls != 1 || !observer_valid ||
+        SSL_is_init_finished(server_ssl))
+        goto cleanup;
+    printf("OBSERVER_BEFORE_COMPLETION=PASS\n");
+
     pfd.fd = sockets[0];
     pfd.events = (ssl_error == SSL_ERROR_WANT_READ) ? POLLIN : POLLOUT;
     pfd.revents = 0;
@@ -266,6 +290,12 @@ int main(void)
     printf("GROUP_VERIFIER_RESULT=%d\n", group_verified);
     printf("TRIAL_ACCEPTED=%d\n", trial_accepted);
     printf("DEADLINE_GATE_REJECTED=%d\n", !trial_accepted);
+
+    printf("OBSERVER_CALLS=%u\n", observer_calls);
+    if (observer_calls != 1 || !observer_valid ||
+        memcmp(observed_digest, state->first_decision_sha256, 32) != 0)
+        goto cleanup;
+    printf("OBSERVER_SEAL_INTEGRITY=PASS\n");
 
     if (timed_out &&
         !handshake_complete &&
