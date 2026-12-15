@@ -54,12 +54,6 @@ static void put_u16(unsigned char *p, uint16_t v)
     p[1] = (unsigned char)v;
 }
 
-static void put_u24(unsigned char *p, uint32_t v)
-{
-    p[0] = (unsigned char)(v >> 16);
-    p[1] = (unsigned char)(v >> 8);
-    p[2] = (unsigned char)v;
-}
 
 static int read_exact(int fd, unsigned char *buf, size_t len)
 {
