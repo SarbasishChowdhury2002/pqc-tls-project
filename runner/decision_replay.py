@@ -46,7 +46,8 @@ def validate_seal(server):
     if supported != d["supported"] or immediate != d["immediate_raw"]:
         raise ValueError("raw ClientHello mask mismatch")
     valid, ranked = replay(dict(d, immediate=immediate))
-    if d["valid"] != valid or d["immediate"] != (immediate & valid):
+    expected_immediate = immediate & valid if valid else immediate
+    if d["valid"] != valid or d["immediate"] != expected_immediate:
         raise ValueError("sealed authorization mismatch")
     if d["ranked_count"] != len(ranked) or d["ranked_slots"][:len(ranked)] != ranked:
         raise ValueError("sealed ranking mismatch")
@@ -54,7 +55,8 @@ def validate_seal(server):
         raise ValueError("alternative selection requires separate replay")
     if ranked and (d["selected_config"] != ranked[0] or d["callback_result"] != 1 or d["failed"]):
         raise ValueError("sealed selection mismatch")
-    if not ranked and (d["callback_result"] != 0 or not d["failed"]):
+    if not ranked and (d["callback_result"] != 0 or d["failed"] != 1 or
+                       d["selected_config"] != -1 or d["failure_alert"] != 40):
         raise ValueError("sealed rejection mismatch")
     return d
 
