@@ -66,6 +66,10 @@ def main():
         path = Path(path).resolve()
         if fingerprints.get(str(path)) != controller.sha256_file(path):
             raise ValueError(f"environment fingerprint mismatch: {path}")
+    if a.reservations:
+        for path, data in ((a.reservations, reservation_raw), (a.excluded_seeds, excluded_raw)):
+            if fingerprints.get(str(path.resolve())) != hashlib.sha256(data).hexdigest():
+                raise ValueError(f"environment fingerprint mismatch: {path}")
     if environment["requested_affinity"] != dict(client=args.client_cpu, server=args.server_cpu):
         raise ValueError("environment affinity mismatch")
     if args.client_cpu is None or args.server_cpu is None:
