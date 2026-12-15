@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import experiment_controller as controller
 from decision_replay import validate_success
+from e1_schedule import build_plan
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -17,6 +18,10 @@ def main():
     plan = json.loads(raw)
     if plan["dataset_class"] != "pilot" or plan["n_segments"] != [4,5,5]:
         raise ValueError("only calibrated pilot plans supported")
+    expected = build_plan(plan["conditions"], plan["repetitions"],
+                          plan["schedule_seed"], plan["warmups"])
+    if plan != expected:
+        raise ValueError("pilot plan differs from deterministic schedule")
     rows = plan["trials"]
     if not rows or len({r["trial_id"] for r in rows}) != len(rows):
         raise ValueError("invalid trial identifiers")
@@ -56,7 +61,7 @@ def main():
         args.trial_context = row
         args.output = str(a.directory / f'trial-{row["trial_id"]:08d}.jsonl')
         rc = controller.cmd_run(args)
-        if rc == 2:
+        if rc != 0:
             raise RuntimeError("critical controller failure; pilot stopped")
         for line in Path(args.output).read_text().splitlines():
             record = json.loads(line)
