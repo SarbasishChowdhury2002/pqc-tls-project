@@ -32,7 +32,7 @@ def validate_deadline(attempt):
             "missing early decision evidence")
 
 
-def accept_trial(records, row, rc, used_seeds):
+def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
     require(rc in (0, 1), "critical controller return code")
     require(len(records) in (2, 3), "unexpected record count")
     manifest, *attempts = records
@@ -43,6 +43,16 @@ def accept_trial(records, row, rc, used_seeds):
     require(manifest["loss_probability"] == row["loss"], "manifest loss")
     require(manifest["n_segments"] == [4, 5, 5], "segment counts")
     require(manifest["test_fault"] is None, "test fault")
+    if reserved_retry_seed is not None:
+        require(type(reserved_retry_seed) is int and 0 <= reserved_retry_seed < 2**63,
+                "reserved retry range")
+        require(reserved_retry_seed != row["attempt_seed"] and reserved_retry_seed not in used_seeds,
+                "reserved retry collision")
+        require(type(manifest.get("reserved_retry_seed")) is int and
+                manifest["reserved_retry_seed"] == reserved_retry_seed, "manifest retry reservation")
+    else:
+        require(manifest.get("reserved_retry_seed") is None and len(attempts) == 1,
+                "missing external retry reservation")
     pending = set()
     for i, attempt in enumerate(attempts, 1):
         require(attempt["dataset_class"] == "confirmatory_primary", "attempt class")
@@ -56,6 +66,8 @@ def accept_trial(records, row, rc, used_seeds):
         require(seed not in used_seeds and seed not in pending, "seed collision")
         if i == 1:
             require(seed == row["attempt_seed"], "initial seed")
+        else:
+            require(seed == reserved_retry_seed, "reserved retry seed mismatch")
         pending.add(seed)
         if i < len(attempts):
             require(attempt["attempt_status"] == "INVALID" and
