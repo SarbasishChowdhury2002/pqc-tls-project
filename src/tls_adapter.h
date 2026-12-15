@@ -74,6 +74,7 @@ struct pqc_tls_connection_state {
     int first_decision_sealed;
     unsigned char first_decision_sha256[32];
     char *first_decision_json;
+    char *first_metadata_json;
 };
 
 /* Borrowed pointer; valid until the SSL object is freed. */
