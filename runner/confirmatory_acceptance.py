@@ -30,7 +30,7 @@ def validate_deadline(attempt):
         if timed_out:
             require(rc != 0 and endpoint.get("_timeout") is True and
                     endpoint["status"] == "FAIL", "timed-out endpoint")
-            require(not any(key in endpoint for key in ("handshake_duration_ns", "cpu_time_ns", "tcp_segs_in", "tcp_segs_out", "bio_read", "bio_written")), "fabricated timeout measurements")
+            require(not any(key in endpoint for key in ("handshake_duration_ns", "cpu_time_ns", "cpu_duration_ns", "tcp_info_valid", "tcp_segs_in", "tcp_segs_out", "bio_read", "bio_written", "bio_read_bytes", "bio_written_bytes")), "fabricated timeout measurements")
     require(attempt["server"].get("_early_decision_received") is True,
             "missing early decision evidence")
 
@@ -137,6 +137,12 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
                 final["failure_class"] is None and
                 not final["measurement_errors"], "success classification")
         validate_success(final, require_seal=True)
+        for role in ("client", "server"):
+            endpoint = final[role]
+            for key in ("handshake_duration_ns", "cpu_duration_ns", "tcp_segs_in", "tcp_segs_out", "bio_read_bytes", "bio_written_bytes"):
+                value = endpoint[key]
+                require(type(value) is int and value >= (1 if key in ("handshake_duration_ns", "bio_read_bytes", "bio_written_bytes") else 0), "invalid measurement: " + role + " " + key)
+            require(endpoint["tcp_info_valid"] is True, "invalid TCP instrumentation")
     else:
         require(final["attempt_status"] == "FAIL" and
                 final["failure_class"] in ("F3a", "F3b"), "unexpected failure")
