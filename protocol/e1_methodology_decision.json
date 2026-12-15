@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "experiment": "E1-primary",
-  "status": "recommended_methodology_pending_approval_and_readiness",
-  "approval_basis": "Assistant recommendation; user clarified that prior instruction requested best decisions, not explicit methodology approval",
-  "supervisor_approval": "not_verified",
+  "status": "project_level_approved_pending_final_readiness",
+  "approval_basis": "User explicitly approved proceeding with recommended methodology and delegated technical decisions on 2026-12-15",
+  "supervisor_approval": "not independently verified; user reports supervisor's objective is IEEE Access acceptance",
   "execution_authorized": false,
   "design": {
     "policy": "P0",
