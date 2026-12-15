@@ -1,9 +1,36 @@
 """Offline acceptance of primary trial records. Does not authorize execution."""
+import math
 from decision_replay import validate_success, validate_seal
 
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+def validate_deadline(attempt):
+    e = attempt["execution"]
+    require(e["failure_class"] == "F3b", "execution failure class")
+    require(e["timeout_reason"] == "shared_handshake_deadline", "timeout reason")
+    require(e["attempt"] == attempt["attempt"] and e["seed"] == attempt["seed"],
+            "execution identity")
+    budget = e["process_timeout_seconds"]
+    elapsed = e["handshake_attempt_elapsed_seconds"]
+    require(all(type(v) in (int, float) and math.isfinite(v) and v > 0
+                for v in (budget, elapsed, e["deadline_monotonic"])), "deadline values")
+    require(elapsed >= budget, "premature deadline")
+    flags = [e["client_timed_out"], e["server_timed_out"]]
+    require(all(type(v) is bool for v in flags) and any(flags), "timeout flags")
+    for role, timed_out in zip(("client", "server"), flags):
+        endpoint = attempt[role]
+        rc = e[role + "_returncode"]
+        require(type(rc) is int and endpoint["_process_returncode"] == rc,
+                "process return code")
+        if timed_out:
+            require(rc != 0 and endpoint.get("_timeout") is True and
+                    endpoint["status"] == "FAIL", "timed-out endpoint")
+            require("handshake_duration_ns" not in endpoint, "fabricated timeout duration")
+    require(attempt["server"].get("_early_decision_received") is True,
+            "missing early decision evidence")
+
 
 def accept_trial(records, row, rc, used_seeds):
     require(rc in (0, 1), "critical controller return code")
@@ -44,6 +71,8 @@ def accept_trial(records, row, rc, used_seeds):
     else:
         require(final["attempt_status"] == "FAIL" and
                 final["failure_class"] in ("F3a", "F3b"), "unexpected failure")
+        if final["failure_class"] == "F3b":
+            validate_deadline(final)
         if final["failure_class"] == "F3a":
             require(not final["measurement_errors"], "invalid measurements")
     sealed = validate_seal(final["server"])
