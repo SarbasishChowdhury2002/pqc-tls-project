@@ -13,7 +13,7 @@ def append_event(stream, event):
     stream.flush()
     os.fsync(stream.fileno())
 
-def execute(directory, pilot, output, args, binding):
+def execute(directory, pilot, output, args, binding, *, primary_guard=None):
     """Consume a fresh directory only; never resume or discard failed evidence."""
     directory = Path(directory)
     plan, retries, used = audit_inputs(
@@ -28,7 +28,8 @@ def execute(directory, pilot, output, args, binding):
         append_event(journal, dict(event="start", scheduled=len(plan["trials"]),
                                   environment_sha256=binding["environment_sha256"]))
         try:
-            provider = make_provider(args, output, binding)
+            provider = (make_provider(args, output, binding) if primary_guard is None else
+                        make_provider(args, output, binding, primary_guard=primary_guard))
             for row in plan["trials"]:
                 trial = row["trial_id"]
                 append_event(journal, dict(event="started", trial_id=trial))
