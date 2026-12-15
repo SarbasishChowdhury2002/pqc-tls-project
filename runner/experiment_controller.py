@@ -361,12 +361,16 @@ def _kill_and_collect(proc: subprocess.Popen) -> tuple[bytes, bytes]:
 
 def real_attempt(args, port: int, attempt_no: int, seed: int) -> tuple[dict, dict, dict]:
     binary = str(Path(args.binary).resolve())
-    server_cmd = ns_exec(args.server_ns, [
+    server_cpu = getattr(args, "server_cpu", None)
+    client_cpu = getattr(args, "client_cpu", None)
+    server_prefix = ["taskset", "-c", str(server_cpu)] if server_cpu is not None else []
+    client_prefix = ["taskset", "-c", str(client_cpu)] if client_cpu is not None else []
+    server_cmd = ns_exec(args.server_ns, server_prefix + [
         binary, "server", str(port), args.server_ip, args.cert, args.key,
         str(POLICIES[args.policy]), str(MIGRATIONS[args.migration]),
         str(MODES[args.mode]), str(args.loss), *map(str, args.n_segments)
     ], args.sudo_command)
-    client_cmd = ns_exec(args.client_ns, [
+    client_cmd = ns_exec(args.client_ns, client_prefix + [
         binary, "client", str(port), args.server_ip, args.ca, args.hostname
     ], args.sudo_command)
 
@@ -642,6 +646,8 @@ def build_parser():
     r.add_argument("--key", required=True)
     r.add_argument("--ca", required=True)
     r.add_argument("--hostname", default="probe.test")
+    r.add_argument("--client-cpu", type=int)
+    r.add_argument("--server-cpu", type=int)
     r.add_argument("--server-ns", default="pqc-server")
     r.add_argument("--client-ns", default="pqc-client")
     r.add_argument("--server-ip", default="10.200.1.2")
