@@ -488,6 +488,12 @@ int main(void)
         relay.client_hellos == 1 &&
         relay.mutated_client_hellos == 1 &&
         relay.relay_errors == 0) {
+    if (!state->first_decision_sealed || state->first_decision_json == NULL)
+        goto cleanup;
+    printf("RA1_F3C ");
+    for (unsigned int j = 0; j < 32; ++j)
+        printf("%02x", (unsigned)state->first_decision_sha256[j]);
+    printf(" %s\n", state->first_decision_json);
         success = 1;
     }
 
