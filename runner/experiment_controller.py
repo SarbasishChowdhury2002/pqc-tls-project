@@ -212,8 +212,40 @@ def parse_last_json(stdout: str, role: str) -> dict:
             obj = json.loads(line)
             if obj.get("role") != role:
                 raise TelemetryError(f"expected {role} JSON result")
+            if obj.get("record_type") == "first_decision":
+                continue
+            if obj.get("status") not in ("PASS", "FAIL"):
+                raise TelemetryError("invalid final result")
             return obj
     raise TelemetryError(f"{role} emitted no JSON result")
+
+
+def recover_first_decision(stdout: str, result: dict) -> None:
+    """Recover a complete early event; never manufacture outcome measurements."""
+    events = []
+    for line in stdout.splitlines():
+        if not line.startswith("{"):
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError:
+            raise TelemetryError("malformed server JSON")
+        if obj.get("record_type") == "first_decision":
+            events.append(obj)
+    if not events:
+        return
+    if len(events) != 1 or events[0].get("role") != "server":
+        raise TelemetryError("invalid early decision event count or role")
+    event = events[0]
+    raw = event.get("first_decision_json")
+    digest = event.get("first_decision_sha256")
+    if not isinstance(raw, str) or hashlib.sha256(raw.encode()).hexdigest() != digest:
+        raise TelemetryError("early decision digest mismatch")
+    for key in ("first_decision_json", "first_decision_sha256"):
+        if key in result and result[key] != event[key]:
+            raise TelemetryError("early/final decision mismatch")
+        result[key] = event[key]
+    result["_early_decision_received"] = True
 
 
 def ns_exec(namespace: str, command: list[str], sudo_command: str = "sudo") -> list[str]:
@@ -484,6 +516,9 @@ def real_attempt(args, port: int, attempt_no: int, seed: int) -> tuple[dict, dic
                         f"stderr={_tail_text(server_err)!r}"
                     ) from exc
 
+        recover_first_decision(
+            server_out.decode("utf-8"), server_obj
+        )
         server_obj["_process_returncode"] = server.returncode
         server_obj["_stdout_tail"] = _tail_text(server_out)
         server_obj["_stderr_tail"] = _tail_text(server_err)
