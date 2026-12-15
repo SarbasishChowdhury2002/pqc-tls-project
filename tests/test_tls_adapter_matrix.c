@@ -377,6 +377,18 @@ static int run_case(
         }
     }
 
+    if (state != NULL && state->first_decision_sealed &&
+        state->first_decision_json != NULL) {
+        printf("RA1_MATRIX %d %d %u %d %d %d ", case_number, expected,
+               (unsigned)expected_valid, (int)policy, (int)migration, (int)mode);
+        for (unsigned int j = 0; j < 32; ++j)
+            printf("%02x", (unsigned)state->first_decision_sha256[j]);
+        printf(" %s\n", state->first_decision_json);
+    } else {
+        fprintf(stderr, "RA1_MISSING_SEAL case=%d\n", case_number);
+        ok = 0;
+    }
+
     if (!ok) {
         fprintf(stderr,
                 "MATRIX_MISMATCH case=%d supported=0x%02x "
