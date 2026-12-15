@@ -121,6 +121,19 @@ static void emit_result(
         printf("],\"alternative_count\":%u,\"failed\":%d,\"failure_alert\":%d}",
                state->alternative_count, state->failed, state->failure_alert);
     }
+    if (state && state->first_decision_sealed && state->first_decision_json) {
+        const unsigned char *p = (const unsigned char *)state->first_decision_json;
+        printf(",\"first_decision_json\":\"");
+        for (; *p; ++p) {
+            if (*p == '"' || *p == '\\') putchar('\\');
+            if (*p < 32) printf("\\u%04x", (unsigned)*p);
+            else putchar(*p);
+        }
+        printf("\",\"first_decision_sha256\":\"");
+        for (unsigned i = 0; i < 32; ++i)
+            printf("%02x", (unsigned)state->first_decision_sha256[i]);
+        putchar('"');
+    }
     puts("}");
     fflush(stdout);
 }
