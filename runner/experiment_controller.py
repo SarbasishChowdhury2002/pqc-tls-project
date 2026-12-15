@@ -552,6 +552,7 @@ def cmd_run(args) -> int:
     run_id = str(uuid.uuid4())
     env = {
         "client_cpu": client_cpu, "server_cpu": server_cpu,
+        "environment_sha256": getattr(args, "environment_sha256", None),
         "run_id": run_id, "binary_sha256": sha256_file(Path(args.binary)),
         "cert_sha256": sha256_file(Path(args.cert)), "ca_sha256": sha256_file(Path(args.ca)),
         "policy": args.policy, "migration": args.migration, "mode": args.mode,
