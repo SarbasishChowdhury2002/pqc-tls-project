@@ -11,6 +11,7 @@
 
 #include <openssl/crypto.h>
 #include <openssl/err.h>
+#include <openssl/evp.h>
 
 /* TLS extension type values from the TLS specification. */
 #define PQC_EXT_SUPPORTED_GROUPS 10U
@@ -87,7 +88,11 @@ static void pqc_connection_state_free(
     (void)argl;
     (void)argp;
 
-    free(ptr);
+    struct pqc_tls_connection_state *state = ptr;
+    if (state != NULL) {
+        free(state->first_decision_json);
+        free(state);
+    }
 }
 
 int pqc_tls_adapter_init(void)
@@ -117,6 +122,43 @@ pqc_tls_adapter_get_state(const SSL *ssl)
         SSL_get_ex_data(ssl, pqc_ssl_ex_index);
 }
 
+/* Seal the first decision only; subsequent callbacks cannot overwrite it. */
+static int pqc_seal_first(struct pqc_tls_connection_state *s, int result)
+{
+    char buf[1024];
+    unsigned int digest_len = 0;
+    int len;
+    if (s->first_decision_sealed || s->callback_count != 1)
+        return result;
+    s->first_callback_result = result;
+    len = snprintf(buf, sizeof(buf),
+        "{\"policy\":%d,\"migration\":%d,\"mode\":%d,"
+        "\"loss_probability\":%.17g,\"n_segments\":[%u,%u,%u],"
+        "\"supported\":%u,\"immediate_raw\":%u,\"immediate\":%u,\"valid\":%u,"
+        "\"ranked_count\":%u,\"ranked_slots\":[%d,%d,%d],"
+        "\"selected_config\":%d,\"parse_status\":%d,\"callback_result\":%d,"
+        "\"failed\":%d,\"failure_alert\":%d,\"alternative_count\":%u}",
+        (int)s->config_snapshot.policy, (int)s->config_snapshot.migration,
+        (int)s->config_snapshot.mode, s->config_snapshot.loss_probability,
+        s->n_segments_snapshot[0], s->n_segments_snapshot[1], s->n_segments_snapshot[2],
+        (unsigned)s->supported_first, (unsigned)s->immediate_raw_first,
+        (unsigned)s->immediate_first, (unsigned)s->valid_first,
+        s->ranked_count, s->ranked_candidates[0], s->ranked_candidates[1],
+        s->ranked_candidates[2], s->selected_config, s->first_parse_status,
+        result, s->failed, s->failure_alert, s->alternative_count);
+    if (len < 0 || (size_t)len >= sizeof(buf)) return SSL_CLIENT_HELLO_ERROR;
+    s->first_decision_json = strdup(buf);
+    if (s->first_decision_json == NULL) return SSL_CLIENT_HELLO_ERROR;
+    if (EVP_Digest(buf, (size_t)len, s->first_decision_sha256, &digest_len,
+                   EVP_sha256(), NULL) != 1 || digest_len != 32) {
+        free(s->first_decision_json);
+        s->first_decision_json = NULL;
+        return SSL_CLIENT_HELLO_ERROR;
+    }
+    s->first_decision_sealed = 1;
+    return result;
+}
+
 static int pqc_fail(
     struct pqc_tls_connection_state *state,
     int *alert,
@@ -136,7 +178,7 @@ static int pqc_fail(
     if (alert != NULL)
         *alert = alert_value;
 
-    return SSL_CLIENT_HELLO_ERROR;
+    return pqc_seal_first(state, SSL_CLIENT_HELLO_ERROR);
 }
 
 static int pqc_parse_client_hello(
@@ -292,6 +334,7 @@ static int pqc_client_hello_callback(
             &key_shares,
             &parse_status)) {
 
+        if (state->callback_count == 1) state->first_parse_status = parse_status;
         fprintf(stderr, "ADAPTER_PARSE_FAILED status=%s\n",
                 pqc_parse_status_name(parse_status));
         fflush(stderr);
@@ -341,6 +384,8 @@ static int pqc_client_hello_callback(
     }
 
     /* First ClientHello: compute the hard authorization intersection. */
+    state->first_parse_status = PQC_PARSE_OK;
+    state->immediate_raw_first = immediate_mask;
     state->supported_first = supported_mask;
     state->immediate_first = immediate_mask;
 
@@ -464,6 +509,12 @@ static int pqc_client_hello_callback(
                 "ADAPTER_SELECTION_FINAL selected=%s rank=%u\n",
                 pqc_config_name((enum pqc_config)candidate), rank_index);
         fflush(stderr);
+        if (pqc_seal_first(state, SSL_CLIENT_HELLO_SUCCESS) != SSL_CLIENT_HELLO_SUCCESS) {
+            state->failed = 1;
+            state->failure_alert = SSL_AD_INTERNAL_ERROR;
+            if (alert != NULL) *alert = SSL_AD_INTERNAL_ERROR;
+            return SSL_CLIENT_HELLO_ERROR;
+        }
         return SSL_CLIENT_HELLO_SUCCESS;
     }
 
