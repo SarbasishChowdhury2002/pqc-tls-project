@@ -257,9 +257,9 @@ def recover_first_decision(stdout: str, result: dict) -> None:
 
 
 def ns_exec(namespace: str, command: list[str], sudo_command: str = "sudo") -> list[str]:
-    # Namespace execution is privileged on the workstation; keep the controller
-    # itself running as the unprivileged project user.
-    return [sudo_command, "ip", "netns", "exec", namespace, *command]
+    # Root-run campaigns must own the endpoint directly for deadline cleanup.
+    prefix = [] if os.geteuid() == 0 else [sudo_command]
+    return [*prefix, "ip", "netns", "exec", namespace, *command]
 
 
 def derive_netem_seeds(attempt_seed: int) -> tuple[int, int]:
