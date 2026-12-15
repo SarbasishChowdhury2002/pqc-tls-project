@@ -1,11 +1,14 @@
 """Controller adapter preparation. Existing controller authorization remains mandatory."""
 import copy
+import hashlib
 from pathlib import Path
 from campaign_executor import strict_json
 import experiment_controller as controller
 
 def make_provider(args, directory, binding):
-    directory = Path(directory)
+    args = copy.deepcopy(args)
+    binding = copy.deepcopy(binding)
+    directory = Path(directory).resolve()
     if args.trials != 1 or args.test_fault is not None:
         raise ValueError("single trial without fault injection required")
     if args.client_cpu != binding["client_cpu"] or args.server_cpu != binding["server_cpu"]:
@@ -14,7 +17,18 @@ def make_provider(args, directory, binding):
         raise ValueError("expected 15-second deadline")
     if not directory.is_dir():
         raise ValueError("campaign directory must already exist")
+    def verify_inputs():
+        for role, field in (("binary", "binary"), ("cert", "cert"), ("ca", "ca"), ("tc_binary", "tc_binary")):
+            path = Path(getattr(args, field)).resolve(strict=True)
+            if hashlib.sha256(path.read_bytes()).hexdigest() != binding[role + "_sha256"]:
+                raise ValueError("provider fingerprint mismatch: " + role)
+            if role == "tc_binary" and str(path) != binding["tc_binary"]:
+                raise ValueError("provider tc path mismatch")
+        if args.openssl_build != binding["openssl_build"]:
+            raise ValueError("provider OpenSSL label mismatch")
+    verify_inputs()
     def provider(row, retry):
+        verify_inputs()
         a = copy.deepcopy(args)
         if type(row["trial_id"]) is not int or row["trial_id"] < 1:
             raise ValueError("invalid trial identifier")
