@@ -88,6 +88,51 @@ def validate_network(attempt, row):
     return tuple(seeds)
 
 
+def validate_failure_class(attempt):
+    """Independently reconstruct endpoint instrumentation and outcome precedence."""
+    errors = []
+    for role in ("client", "server"):
+        obj = attempt[role]
+        require(isinstance(obj, dict), "missing endpoint")
+        for key, minimum in (("handshake_duration_ns", 1), ("cpu_duration_ns", 0)):
+            v = obj.get(key)
+            if type(v) is not int or v < minimum:
+                errors.append(f"{role}_{key.removesuffix('_ns')}_invalid")
+        if obj.get("tcp_info_valid") is not True:
+            errors.append(f"{role}_tcp_info_unavailable")
+        for key in ("tcp_segs_in", "tcp_segs_out", "bio_read_bytes", "bio_written_bytes"):
+            v = obj.get(key)
+            if type(v) is not int or v < 0:
+                errors.append(f"{role}_{key}_invalid")
+        for direction in ("read", "written"):
+            v = obj.get(f"bio_{direction}_bytes")
+            if type(v) is int and v <= 0:
+                errors.append(f"{role}_bio_{direction}_empty")
+    require(attempt["measurement_errors"] == errors, "measurement error reconstruction mismatch")
+    c, s, e = attempt["client"], attempt["server"], attempt["execution"]
+    both_pass = c.get("status") == s.get("status") == "PASS"
+    tls_ok = both_pass and s.get("group_verified") == 1 and c.get("group") == s.get("group")
+    require(not (e.get("failure_class") in ("F2", "F6", "HARNESS_ERROR") or
+                 (s.get("ssl_result") == 1 and s.get("group_verified") != 1) or
+                 (both_pass and c.get("group") != s.get("group"))), "critical failure contradiction")
+    failure = attempt["failure_class"]
+    if failure == "F3b":
+        validate_deadline(attempt)
+    elif failure == "F7":
+        require(bool(errors) and e.get("failure_class") in (None, "F7"), "F7 classification")
+        require(attempt["attempt_status"] == "INVALID", "F7 status")
+    elif failure == "F3a":
+        require(not errors and not tls_ok and e.get("failure_class") in (None, "F3a"), "F3a classification")
+        require(c.get("status") in ("PASS", "FAIL") and s.get("status") in ("PASS", "FAIL") and
+                "FAIL" in (c.get("status"), s.get("status")), "F3a endpoint status")
+        require(not any(obj.get("_timeout") is True for obj in (c, s)), "F3a timeout contradiction")
+    elif failure is None:
+        require(tls_ok and not errors and e.get("failure_class") is None, "success contradiction")
+    else:
+        raise ValueError("unsupported failure classification")
+    return errors
+
+
 def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
     require(rc in (0, 1), "critical controller return code")
     require(len(records) in (2, 3), "unexpected record count")
@@ -126,6 +171,7 @@ def accept_trial(records, row, rc, used_seeds, *, reserved_retry_seed=None):
             require(seed == reserved_retry_seed, "reserved retry seed mismatch")
         validate_scheduled_decision(attempt, row)
         validate_network(attempt, row)
+        validate_failure_class(attempt)
         pending.add(seed)
         if i < len(attempts):
             require(attempt["attempt_status"] == "INVALID" and
