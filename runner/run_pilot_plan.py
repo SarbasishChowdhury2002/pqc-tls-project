@@ -6,11 +6,14 @@ from pathlib import Path
 import experiment_controller as controller
 from decision_replay import validate_success
 from e1_schedule import build_plan
+from retry_seed_plan import reserve_retries
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--plan", type=Path, required=True)
     p.add_argument("--directory", type=Path, required=True)
+    p.add_argument("--reservations", type=Path)
+    p.add_argument("--excluded-seeds", type=Path)
     p.add_argument("--environment", type=Path, required=True)
     p.add_argument("controller_args", nargs=argparse.REMAINDER)
     a = p.parse_args()
@@ -27,6 +30,29 @@ def main():
         raise ValueError("invalid trial identifiers")
     if len({r["attempt_seed"] for r in rows}) != len(rows):
         raise ValueError("duplicate seeds")
+    retries = {}
+    if bool(a.reservations) != bool(a.excluded_seeds):
+        raise ValueError("both reservation and exclusion files required")
+    if a.reservations:
+        reservation_raw = a.reservations.read_bytes()
+        excluded_raw = a.excluded_seeds.read_bytes()
+        excluded = json.loads(excluded_raw)
+        if any(type(v) is not int or not 0 <= v < 2**63 for v in excluded) or len(set(excluded)) != len(excluded):
+            raise ValueError("invalid exclusion inventory")
+        retries = reserve_retries(rows, excluded)
+        expected_reservation = {
+            "schema_version": 1, "dataset_class": "pilot",
+            "plan_sha256": hashlib.sha256(raw).hexdigest(),
+            "retry_seeds": {str(k): v for k, v in retries.items()},
+        }
+        if json.loads(reservation_raw) != expected_reservation:
+            raise ValueError("pilot reservation mismatch")
+        directional = set()
+        for seed in set(excluded) | {r["attempt_seed"] for r in rows} | set(retries.values()):
+            for value in controller.derive_netem_seeds(seed):
+                if value in directional:
+                    raise ValueError("directional seed collision")
+                directional.add(value)
     extra = a.controller_args
     if extra and extra[0] == "--":
         extra = extra[1:]
@@ -50,7 +76,11 @@ def main():
     (a.directory / "environment.sha256").write_text(args.environment_sha256+"\n")
     (a.directory / "plan.json").write_bytes(raw)
     (a.directory / "plan.sha256").write_text(hashlib.sha256(raw).hexdigest()+"\n")
+    if a.reservations:
+        (a.directory / "retry_reservations.json").write_bytes(reservation_raw)
+        (a.directory / "excluded_seeds.json").write_bytes(excluded_raw)
     for row in rows:
+        args.reserved_retry_seed = retries.get(row["trial_id"])
         if row["policy"] != "P0" or row["migration"] != "M0":
             raise ValueError("invalid primary policy")
         if type(row["trial_id"]) is not int or row["trial_id"] < 1:
