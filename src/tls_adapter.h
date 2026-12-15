@@ -5,12 +5,16 @@
 
 #include "selector.h"
 
+struct pqc_tls_connection_state;
+typedef void (*pqc_decision_observer)(const struct pqc_tls_connection_state *);
+
 struct pqc_tls_adapter_config {
     enum pqc_policy policy;
     enum pqc_migration migration;
     enum pqc_mode mode;
     double loss_probability;
     const unsigned int *n_segments;
+    pqc_decision_observer decision_observer;
 #ifdef PQC_ENABLE_TEST_FAULT_INJECTION
     /* Test builds only: candidates marked here are skipped before OpenSSL. */
     pqc_mask_t test_unavailable_mask;
