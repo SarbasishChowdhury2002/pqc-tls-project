@@ -34,6 +34,7 @@ def collect(args):
     openssl = str(prefix / "bin/openssl")
     files = [args.binary, args.tc, args.cert, args.ca, args.plan,
              prefix/"lib64/libssl.so.3", prefix/"lib64/libcrypto.so.3"]
+    files.extend(getattr(args, 'extra_file', []))
     manifest = dict(schema_version=1,
         timestamp_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
         files=[fingerprint(p) for p in files],
@@ -73,6 +74,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("binary","tc","cert","ca","plan","openssl-prefix","output"):
         p.add_argument("--"+name, required=True)
+    p.add_argument("--extra-file", action="append", default=[])
     p.add_argument("--client-cpu",type=int,required=True)
     p.add_argument("--server-cpu",type=int,required=True)
     p.add_argument("--client-ns",default="pqc-client")
