@@ -10,6 +10,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--plan", type=Path, required=True)
     p.add_argument("--directory", type=Path, required=True)
+    p.add_argument("--environment", type=Path, required=True)
     p.add_argument("controller_args", nargs=argparse.REMAINDER)
     a = p.parse_args()
     raw = a.plan.read_bytes()
@@ -27,7 +28,21 @@ def main():
     args = controller.build_parser().parse_args(["run", "--mode", "B2", "--output", "unused", *extra])
     if args.test_fault or args.trials != 1:
         raise ValueError("pilot requires single trials and no fault injection")
+    environment_raw = a.environment.read_bytes()
+    environment = json.loads(environment_raw)
+    fingerprints = {entry["path"]: entry["sha256"] for entry in environment["files"]}
+    for path in (a.plan, args.binary, args.cert, args.ca, args.tc_binary):
+        path = Path(path).resolve()
+        if fingerprints.get(str(path)) != controller.sha256_file(path):
+            raise ValueError(f"environment fingerprint mismatch: {path}")
+    if environment["requested_affinity"] != dict(client=args.client_cpu, server=args.server_cpu):
+        raise ValueError("environment affinity mismatch")
+    if args.client_cpu is None or args.server_cpu is None:
+        raise ValueError("pilot requires explicit endpoint affinity")
     a.directory.mkdir(parents=True, exist_ok=False)
+    (a.directory / "environment.json").write_bytes(environment_raw)
+    args.environment_sha256 = hashlib.sha256(environment_raw).hexdigest()
+    (a.directory / "environment.sha256").write_text(args.environment_sha256+"\n")
     (a.directory / "plan.json").write_bytes(raw)
     (a.directory / "plan.sha256").write_text(hashlib.sha256(raw).hexdigest()+"\n")
     for row in rows:
